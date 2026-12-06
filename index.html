@@ -767,30 +767,139 @@
       .hero-card, .card, .lesson-card { padding: 16px 14px; }
       .hide-xs { display: none; }
     }
+  
+    /* === OFFICIAL RELEASE v2 COMPACT & CLEAN OVERRIDES === */
+    body { padding-bottom: 24px; }
+    .topbar { padding: calc(6px + env(safe-area-inset-top, 0px)) 14px 6px; }
+    .topbar-inner { gap: 8px; }
+    .brand-logo { width: 34px; height: 34px; font-size: 1.08rem; border-radius: 10px; }
+    .brand-btn { padding: 4px 6px; font-size: 0.96rem; gap: 8px; }
+    .topbar-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .back-home-btn {
+      border: 1.5px solid var(--ac-bd); background: var(--ac-soft); color: var(--ac);
+      font: inherit; font-size: 0.84rem; font-weight: 800;
+      padding: 6px 12px; border-radius: 10px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px;
+      transition: transform 0.14s, background 0.14s;
+    }
+    .back-home-btn:hover { background: var(--ac); color: #fff; }
+    [data-theme="dark"] .back-home-btn:hover { color: #0b1120; }
+    .subj-crumb-pill {
+      font-size: 0.84rem; font-weight: 800; color: var(--ac);
+      padding: 4px 10px; border-radius: 999px; background: var(--sf-2); border: 1px solid var(--ln);
+    }
+
+    .container { padding: 10px 14px 24px; }
+    .pill-bar { gap: 6px; margin-bottom: 10px; padding-bottom: 2px; align-items: center; }
+    .pill { font-size: 0.83rem; padding: 7px 12px; border-radius: 10px; }
+    .card, .lesson-card { padding: 14px 16px; border-radius: 16px; margin-bottom: 12px; }
+    .chem-glass-card { padding: 16px; border-radius: 18px; margin-bottom: 12px; }
+    .q-stage { padding: 14px 16px; margin-bottom: 10px; min-height: 82px; border-radius: 16px; gap: 6px; }
+    .q-big { font-size: clamp(1.55rem, 4.2vw, 2.35rem); }
+    .q-med { font-size: clamp(1rem, 2.2vw, 1.18rem); }
+    .text-input { padding: 10px 14px; font-size: 1.24rem; margin-bottom: 8px; border-radius: 12px; }
+    .numpad { gap: 6px; max-width: 280px; margin: 2px auto 10px; }
+    .num-key { padding: 8px 0; font-size: 1.15rem; border-radius: 10px; }
+    .mcq-grid { gap: 8px; margin-bottom: 10px; }
+    .mcq-opt { padding: 10px 12px; font-size: 0.93rem; }
+    .feedback-box { padding: 10px 13px; margin: 8px 0; font-size: 0.9rem; }
+    .exam-sticky-bar { top: calc(52px + env(safe-area-inset-top, 0px)); padding: 8px 12px; margin-bottom: 10px; border-radius: 12px; }
+    .toast { bottom: 20px; }
+    .lesson-title { font-size: 1.16rem; margin: 0 0 8px; }
+    .sublesson-tabs { margin: 8px 0 12px; padding-bottom: 8px; gap: 6px; }
+    .sublesson-btn { padding: 6px 11px; font-size: 0.81rem; }
+    .section-box { padding: 12px; margin-bottom: 10px; }
+    .passage-box { padding: 12px 15px; margin-bottom: 10px; font-size: 0.95rem; line-height: 1.68; }
+    .audio-studio-card { padding: 11px 14px; margin-bottom: 10px; gap: 8px; }
+    .quiz-section { margin-top: 12px; padding-top: 12px; }
+    .quiz-card, .exam-q-card { padding: 12px 14px; margin-bottom: 10px; }
+
+    /* Clean 3-Subject Main Menu */
+    .home-clean-wrap { max-width: 980px; margin: 14px auto 0; }
+    .home-header-compact {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+      padding: 12px 16px; background: var(--sf);
+      border: 1px solid var(--ln); border-radius: 16px; box-shadow: var(--sh-sm);
+    }
+    .home-subject-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .home-subj-card {
+      background: var(--sf); border: 2px solid var(--ln);
+      border-radius: 22px; padding: 26px 20px;
+      box-shadow: var(--sh); cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      gap: 10px; transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .home-subj-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px -10px rgba(15, 23, 42, 0.14); }
+    .home-subj-card.math-card:hover { border-color: var(--math); }
+    .home-subj-card.eng-card:hover  { border-color: var(--eng); }
+    .home-subj-card.chem-card:hover { border-color: var(--chem); }
+    .home-subj-icon {
+      width: 68px; height: 68px; border-radius: 20px;
+      display: grid; place-items: center; font-size: 2.2rem;
+    }
+    .math-card .home-subj-icon { background: var(--math-soft); border: 1.5px solid var(--math-bd); }
+    .eng-card .home-subj-icon  { background: var(--eng-soft);  border: 1.5px solid var(--eng-bd); }
+    .chem-card .home-subj-icon { background: var(--chem-soft); border: 1.5px solid var(--chem-bd); }
+    .home-subj-title { margin: 2px 0 0; font-family: 'Nunito', 'Be Vietnam Pro', sans-serif; font-size: 1.45rem; font-weight: 900; }
+    .home-subj-desc { margin: 0; font-size: 0.87rem; color: var(--mu); line-height: 1.48; min-height: 40px; }
+
+    /* Compact inline bars & Chem 2-col mode grid */
+    .compact-toolbar {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 8px;
+      background: var(--sf); border: 1px solid var(--ln);
+      border-radius: 14px; padding: 9px 13px; margin-bottom: 10px;
+      box-shadow: var(--sh-sm);
+    }
+    .chem-modes-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+    }
+    .chem-mode-btn {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 11px 13px; border-radius: 13px;
+      border: 1.5px solid var(--ln); background: var(--sf); color: var(--tx);
+      font: inherit; text-align: left; cursor: pointer; transition: all 0.14s;
+    }
+    .chem-mode-btn:hover { border-color: var(--chem); background: var(--chem-soft); transform: translateY(-1px); }
+    .spk-live-box {
+      font-size: 0.86rem; color: var(--eng); font-weight: 700;
+      background: var(--eng-soft); border: 1px dashed var(--eng-bd);
+      padding: 6px 12px; border-radius: 10px; max-width: 720px; width: 100%;
+    }
+    @media (max-width: 820px) {
+      .home-subject-grid { grid-template-columns: 1fr; gap: 12px; }
+      .home-subj-card { padding: 20px 16px; }
+      .home-subj-desc { min-height: auto; }
+      .chem-modes-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .card, .lesson-card, .chem-glass-card { padding: 12px; }
+    }
   </style>
 </head>
 <body data-subject="home">
   <!-- Ocean Bubbles Background for Chemistry -->
   <div id="bg-bubbles" class="bg-bubbles" aria-hidden="true"></div>
 
-  <!-- Top Navigation Bar -->
+  <!-- Clean Top Navigation Bar (Single Grade Selector + Back to Main Menu when inside a subject) -->
   <header class="topbar">
     <div class="topbar-inner">
-      <button class="brand-btn" onclick="App.go('home')" title="Về Trang chủ">
-        <span class="brand-logo">🎓</span>
-        <span>Học Tốt 3 Môn <span class="hide-xs" style="font-weight:600;color:var(--mu);font-size:0.82rem">· Lớp 1–12</span></span>
-      </button>
-
-      <nav class="nav-tabs" aria-label="Chọn môn học">
-        <button class="nav-tab active" data-nav="home" onclick="App.go('home')">🏠 Trang chủ</button>
-        <button class="nav-tab" data-nav="math" onclick="App.go('math')">📐 Toán Học</button>
-        <button class="nav-tab" data-nav="chem" onclick="App.go('chem')">🧪 Hóa Học</button>
-        <button class="nav-tab" data-nav="eng" onclick="App.go('eng')">🇬🇧 Tiếng Anh</button>
-      </nav>
+      <div class="topbar-left">
+        <button class="brand-btn" onclick="App.go('home')" title="Về Menu chính">
+          <span class="brand-logo">🎓</span>
+          <span>Ôn Tập 3 Môn</span>
+        </button>
+        <button id="btn-back-home" class="back-home-btn" hidden onclick="App.go('home')">⬅️ Menu chính</button>
+        <span id="active-subj-label" class="subj-crumb-pill hide-xs" hidden></span>
+      </div>
 
       <div class="top-actions">
         <select id="global-grade-select" class="grade-pill-select" onchange="App.setStudentGrade(this.value)" aria-label="Chọn lớp học">
-          <option value="all">🎒 Mọi lớp (1–12)</option>
           <option value="1">🎒 Lớp 1</option>
           <option value="2">🎒 Lớp 2</option>
           <option value="3">🎒 Lớp 3</option>
@@ -798,11 +907,12 @@
           <option value="5">🎒 Lớp 5</option>
           <option value="6">🎒 Lớp 6</option>
           <option value="7">🎒 Lớp 7</option>
-          <option value="8">🎒 Lớp 8</option>
+          <option value="8" selected>🎒 Lớp 8</option>
           <option value="9">🎒 Lớp 9</option>
           <option value="10">🎒 Lớp 10</option>
           <option value="11">🎒 Lớp 11</option>
           <option value="12">🎒 Lớp 12</option>
+          <option value="all">🎒 Tất cả (1–12)</option>
         </select>
         <button class="icon-btn" onclick="App.openHelpModal()" title="Hướng dẫn cách học">❓ <span class="hide-xs">Hướng dẫn</span></button>
         <button class="icon-btn" id="btn-sound" onclick="App.toggleSound()" title="Bật/Tắt âm thanh">🔊</button>
@@ -811,85 +921,44 @@
     </div>
   </header>
 
-  <!-- Mobile Bottom Navigation -->
-  <nav class="mobile-bottom-nav" aria-label="Điều hướng di động">
-    <button class="mob-nav-btn active" data-mob-nav="home" onclick="App.go('home')"><span class="ico">🏠</span><span>Trang chủ</span></button>
-    <button class="mob-nav-btn" data-mob-nav="math" onclick="App.go('math')"><span class="ico">📐</span><span>Toán</span></button>
-    <button class="mob-nav-btn" data-mob-nav="chem" onclick="App.go('chem')"><span class="ico">🧪</span><span>Hóa</span></button>
-    <button class="mob-nav-btn" data-mob-nav="eng" onclick="App.go('eng')"><span class="ico">🇬🇧</span><span>Tiếng Anh</span></button>
-    <button class="mob-nav-btn" onclick="App.openHelpModal()"><span class="ico">❓</span><span>Hướng dẫn</span></button>
-  </nav>
-
   <main class="container">
-    <!-- ==================== 1. TRANG CHỦ THÂN THIỆN HỌC SINH ==================== -->
+    <!-- ==================== 1. MENU CHÍNH (3 MÔN: TOÁN · TIẾNG ANH · HÓA) ==================== -->
     <section id="view-home"></section>
 
     <!-- ==================== 2. MÔN TOÁN HỌC (LỚP 1 - 12) ==================== -->
     <section id="view-math" hidden>
-      <div class="breadcrumb-bar">
-        <div class="bc-trail">
-          <button class="bc-link" onclick="App.go('home')">🏠 Trang chủ</button>
-          <span>›</span>
-          <b style="color:var(--math)">📐 Môn Toán Học</b>
-          <span id="math-grade-badge" class="ftag"></span>
-        </div>
-        <button class="btn btn-sm btn-outline" onclick="App.go('home')">⬅️ Đổi môn khác</button>
-      </div>
       <div class="pill-bar">
-        <button class="pill active" data-math-tab="muldiv" onclick="MathApp.switchTab('muldiv')">⚡ Tính Nhẩm &amp; Bảng Cửu Chương</button>
-        <button class="pill" data-math-tab="topics" onclick="MathApp.switchTab('topics')">📚 Chuyên Đề Toán Lớp 1 – 12</button>
-        <button class="pill" data-math-tab="tools" onclick="MathApp.switchTab('tools')">🧮 Máy Giải Phương Trình &amp; Công Cụ</button>
-        <button class="pill" data-math-tab="handbook" onclick="MathApp.switchTab('handbook')">📖 Sổ Tay Công Thức 3 Cấp</button>
+        <button class="pill active" data-math-tab="muldiv" onclick="MathApp.switchTab('muldiv')">⚡ Tính Nhẩm &amp; Cửu Chương</button>
+        <button class="pill" data-math-tab="topics" onclick="MathApp.switchTab('topics')">📚 Chuyên Đề Lớp 1–12</button>
+        <button class="pill" data-math-tab="tools" onclick="MathApp.switchTab('tools')">🧮 Máy Giải Phương Trình</button>
+        <button class="pill" data-math-tab="handbook" onclick="MathApp.switchTab('handbook')">📖 Sổ Tay Công Thức</button>
       </div>
       <div id="math-content"></div>
     </section>
 
     <!-- ==================== 3. MÔN HÓA HỌC (118 NGUYÊN TỐ IUPAC) ==================== -->
     <section id="view-chem" hidden>
-      <div class="breadcrumb-bar">
-        <div class="bc-trail">
-          <button class="bc-link" onclick="App.go('home')">🏠 Trang chủ</button>
-          <span>›</span>
-          <b style="color:var(--chem)">🧪 Môn Hóa Học (IUPAC GDPT 2018)</b>
-        </div>
-        <button class="btn btn-sm btn-outline" onclick="App.go('home')">⬅️ Đổi môn khác</button>
-      </div>
       <div class="pill-bar">
-        <button class="pill active" data-chem-tab="play" onclick="ChemApp.switchTab('play')">🎮 Luyện Tập Hóa Học (8 Chế Độ)</button>
-        <button class="pill" data-chem-tab="ptable" onclick="ChemApp.switchTab('ptable')">🧱 Bảng Tuần Hoàn Đủ 118 Nguyên Tố</button>
-        <button class="pill" data-chem-tab="solub" onclick="ChemApp.switchTab('solub')">💧 Bảng Tính Tan &amp; Dãy Hoạt Động</button>
-        <button class="pill" data-chem-tab="calc" onclick="ChemApp.switchTab('calc')">⚖️ Máy Tính Mol &amp; Phân Tử Khối</button>
-        <button class="pill" data-chem-tab="lookup" onclick="ChemApp.switchTab('lookup')">📋 Tra Cứu Nhanh IUPAC</button>
+        <button class="pill active" data-chem-tab="play" onclick="ChemApp.switchTab('play')">🎮 Luyện Tập (8 Chế Độ)</button>
+        <button class="pill" data-chem-tab="ptable" onclick="ChemApp.switchTab('ptable')">🧱 Bảng Tuần Hoàn 118 NT</button>
+        <button class="pill" data-chem-tab="solub" onclick="ChemApp.switchTab('solub')">💧 Tính Tan &amp; Dãy HĐHH</button>
+        <button class="pill" data-chem-tab="calc" onclick="ChemApp.switchTab('calc')">⚖️ Máy Tính Mol &amp; M</button>
+        <button class="pill" data-chem-tab="lookup" onclick="ChemApp.switchTab('lookup')">📋 Tra Cứu IUPAC</button>
       </div>
       <div id="chem-content"></div>
     </section>
 
     <!-- ==================== 4. MÔN TIẾNG ANH 4 KỸ NĂNG (LỚP 1 - 12) ==================== -->
     <section id="view-eng" hidden>
-      <div class="breadcrumb-bar">
-        <div class="bc-trail">
-          <button class="bc-link" onclick="App.go('home')">🏠 Trang chủ</button>
-          <span>›</span>
-          <b style="color:var(--eng)">🇬🇧 Tiếng Anh 4 Kỹ Năng (Global Success)</b>
-          <span id="eng-grade-pill" class="ftag"></span>
-        </div>
-        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
-          <button class="btn btn-sm btn-soft" id="eng-slow-btn" onclick="EngApp.toggleSlow()">🐢 Đọc chậm: TẮT</button>
-          <button class="btn btn-sm btn-outline" onclick="App.go('home')">⬅️ Đổi môn</button>
-        </div>
-      </div>
-
-      <!-- Grade Quick Bar inside English -->
-      <div id="eng-grade-strip" style="margin-bottom:12px"></div>
-
       <div class="pill-bar">
-        <button class="pill active" data-eng-tab="units" onclick="EngApp.switchTab('units')">📘 1. Bài Học SGK (Units)</button>
-        <button class="pill" data-eng-tab="listening" onclick="EngApp.switchTab('listening')">🎧 2. Luyện Nghe</button>
-        <button class="pill" data-eng-tab="speaking" onclick="EngApp.switchTab('speaking')">🎙️ 3. Luyện Nói &amp; Đọc Phát Âm</button>
-        <button class="pill" data-eng-tab="reading" onclick="EngApp.switchTab('reading')">📖 4. Luyện Đọc Hiểu</button>
-        <button class="pill" data-eng-tab="writing" onclick="EngApp.switchTab('writing')">✍️ 5. Luyện Viết &amp; Từ Vựng</button>
-        <button class="pill" data-eng-tab="grammar" onclick="EngApp.switchTab('grammar')">🌱 6. Ngữ Pháp Gốc &amp; Bất Quy Tắc</button>
-        <button class="pill" data-eng-tab="exams" onclick="EngApp.switchTab('exams')">🔥 7. Kho Đề Thi &amp; 700+ Câu</button>
+        <button class="pill active" data-eng-tab="units" onclick="EngApp.switchTab('units')">📘 1. SGK (Units)</button>
+        <button class="pill" data-eng-tab="listening" onclick="EngApp.switchTab('listening')">🎧 2. Nghe</button>
+        <button class="pill" data-eng-tab="speaking" onclick="EngApp.switchTab('speaking')">🎙️ 3. Nói &amp; Phát Âm</button>
+        <button class="pill" data-eng-tab="reading" onclick="EngApp.switchTab('reading')">📖 4. Đọc Hiểu</button>
+        <button class="pill" data-eng-tab="writing" onclick="EngApp.switchTab('writing')">✍️ 5. Viết &amp; Từ Vựng</button>
+        <button class="pill" data-eng-tab="grammar" onclick="EngApp.switchTab('grammar')">🌱 6. Ngữ Pháp</button>
+        <button class="pill" data-eng-tab="exams" onclick="EngApp.switchTab('exams')">🔥 7. Đề Thi &amp; 700+ Câu</button>
+        <button class="pill" id="eng-slow-btn" style="margin-left:auto;border-color:var(--eng-bd);color:var(--eng)" onclick="EngApp.toggleSlow()">🐇 Đọc chuẩn</button>
       </div>
       <div id="eng-content"></div>
     </section>
@@ -899,39 +968,32 @@
   <div id="help-modal" class="modal-backdrop" hidden onclick="if(event.target===this)App.closeHelpModal()">
     <div class="modal-card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
-        <h2 style="margin:0;font-family:'Nunito',sans-serif">🧭 Hướng Dẫn Sử Dụng Nhanh Cho Học Sinh</h2>
+        <h2 style="margin:0;font-family:'Nunito',sans-serif">🧭 Hướng Dẫn Sử Dụng Nhanh</h2>
         <button class="icon-btn" onclick="App.closeHelpModal()">✕</button>
       </div>
-      <p style="margin:0 0 14px;color:var(--mu)">Chỉ cần 3 bước đơn giản là các bạn học sinh có thể tự ôn bài hiệu quả mỗi ngày:</p>
       <div style="display:grid;gap:10px;margin-bottom:16px">
         <div class="guide-step">
           <div class="gstep-num">1</div>
-          <div><b>Chọn Lớp đang học (Lớp 1 → Lớp 12):</b> Bấm chọn Lớp ở Trang chủ hoặc góc trên màn hình. Phần mềm sẽ tự động gợi ý đúng bài Toán, Hóa, Anh vừa sức với em!</div>
+          <div><b>Chọn Lớp (duy nhất ở góc trên bên phải):</b> Chọn từ Lớp 1 đến Lớp 12. Cả 3 môn Toán, Tiếng Anh và Hóa sẽ tự động cập nhật nội dung đúng lớp của em.</div>
         </div>
         <div class="guide-step">
           <div class="gstep-num">2</div>
-          <div><b>Vào môn học chỉ với 1 chạm:</b>
+          <div><b>Chọn 1 trong 3 môn ở Menu chính:</b>
             <ul style="margin:5px 0 0;padding-left:18px;font-size:0.9rem">
-              <li><b>📐 Môn Toán:</b> Tính nhẩm Cộng–Trừ–Nhân–Chia, làm bài tập chuyên đề Lớp 1–12, dùng Máy giải phương trình từng bước và tra cứu Sổ tay công thức.</li>
-              <li><b>🧪 Môn Hóa:</b> Khám phá <b>Bảng tuần hoàn đủ 118 nguyên tố</b> (bấm vào ô bất kỳ để xem &amp; nghe phát âm IUPAC), Bảng tính tan, Máy tính số Mol tự động và 8 trò chơi luyện Hóa trị – Danh pháp – PTHH.</li>
-              <li><b>🇬🇧 Tiếng Anh:</b> Đủ <b>4 kỹ năng Nghe – Nói – Đọc – Viết</b> cho trọn bộ 12 cuốn Global Success (Lớp 1–12), kèm kho dữ liệu chuyên sâu Lớp 8 hơn 1.200 câu!</li>
+              <li><b>📐 Toán Học:</b> Tính nhẩm 4 phép tính, bài tập chuyên đề Lớp 1–12, máy giải phương trình từng bước và sổ tay công thức.</li>
+              <li><b>🇬🇧 Tiếng Anh:</b> Đủ 4 kỹ năng Nghe – Nói (chấm phát âm qua Micro chính xác từng từ) – Đọc – Viết cho trọn bộ Global Success Lớp 1–12.</li>
+              <li><b>🧪 Hóa Học:</b> 8 chế độ luyện tập IUPAC, Bảng tuần hoàn đủ 118 nguyên tố có phát âm, Bảng tính tan và Máy tính số Mol.</li>
             </ul>
           </div>
         </div>
         <div class="guide-step">
           <div class="gstep-num">3</div>
-          <div><b>Mẹo dùng các nút thông minh:</b>
-            <div style="margin-top:5px;font-size:0.89rem;display:grid;gap:4px">
-              <span>• <b>🔊 Chuẩn / 🐢 Chậm:</b> Nghe giọng đọc bản xứ tốc độ bình thường hoặc chậm rõ từng âm.</span>
-              <span>• <b>🎙️ Thu âm đọc thử (Mục Tiếng Anh › Luyện Nói):</b> Cho phép trình duyệt dùng Micro, đọc to câu tiếng Anh để máy chấm điểm % và chỉ ra từ đọc sai!</span>
-              <span>• <b>Phím Enter trên máy tính:</b> Nhấn <code>Enter</code> để kiểm tra đáp án và nhấn <code>Enter</code> lần nữa để sang câu tiếp theo cực nhanh.</span>
-            </div>
-          </div>
+          <div><b>Mẹo thao tác nhanh:</b> Bấm <b>⬅️ Menu chính</b> ở góc trên để đổi môn bất cứ lúc nào. Trên máy tính có thể nhấn phím <code>Enter</code> để kiểm tra và chuyển câu tiếp theo cực nhanh.</div>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
         <button class="btn btn-sm btn-outline" onclick="App.resetAllStats()">🗑️ Đặt lại điểm &amp; tiến độ</button>
-        <button class="btn btn-primary" onclick="App.closeHelpModal()">Đã hiểu, bắt đầu học thôi! 🚀</button>
+        <button class="btn btn-primary" onclick="App.closeHelpModal()">Bắt đầu học ngay 🚀</button>
       </div>
     </div>
   </div>
@@ -939,7 +1001,7 @@
   <!-- Toast Notification -->
   <div id="toast-msg" class="toast" role="status" aria-live="polite"></div>
 
-  <script>
+<script>
   /* ==================== chem_full_data.js ==================== */
 /* ==================== FULL CHEMISTRY DATASET (118 IUPAC ELEMENTS + TOOLS) ==================== */
 const CHEM_DATA = {
@@ -21530,6 +21592,7 @@ function hydrateAllEnglishData() {
 /* ==================== CORE APP, HOME DASHBOARD, MATH & CHEMISTRY LOGIC ==================== */
 const $ = (id) => document.getElementById(id);
 const escHtml = (str) => String(str ?? '').replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+const escAttrJs = (str) => String(str ?? '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;').replace(/</g, '\\x3c').replace(/>/g, '\\x3e').replace(/\r?\n/g, ' ');
 const shuffleArr = (arr) => {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
@@ -21687,13 +21750,19 @@ const App = {
   },
 
   setStudentGrade(g) {
+    if (this.subject === 'eng' && EngApp.activeExam && !EngApp.activeExam.done && EngApp.tallyExam().answered > 0) {
+      if (!confirm('Đổi lớp sẽ đóng bài kiểm tra đang làm dở. Tiếp tục?')) {
+        this.syncGradeDropdown();
+        return;
+      }
+    }
     this.studentGrade = String(g);
     try { localStorage.setItem('ontap_v5_grade', this.studentGrade); } catch (e) {}
     this.syncGradeDropdown();
     this.syncGradeToModules(this.studentGrade, true);
     this.playSound('click');
-    const lbl = g === 'all' ? 'Mọi lớp (Lớp 1 – 12)' : `Lớp ${g}`;
-    this.toast(`🎒 Đã chỉnh lộ trình học theo ${lbl}!`);
+    const lbl = g === 'all' ? 'Tất cả (Lớp 1 – 12)' : `Lớp ${g}`;
+    this.toast(`🎒 Đã chuyển sang ${lbl}!`);
     if (this.subject === 'home') this.renderHome();
     if (this.subject === 'math') MathApp.render();
     if (this.subject === 'chem') ChemApp.render();
@@ -21706,9 +21775,12 @@ const App = {
       EngApp.curGrade = String(n);
       EngApp.genGrade = String(n);
       if (resetSessions) {
+        EngApp.stopAllAudioAndMic();
         EngApp.curUnitIdx = null;
         EngApp.activeExam = null;
         EngApp.syncGradeState();
+        MathApp.session = null;
+        MathApp.idSession = null;
       }
       if (n <= 5) {
         MathApp.levelFilter = 'Tiểu học';
@@ -21718,16 +21790,16 @@ const App = {
       } else if (n <= 9) {
         MathApp.levelFilter = 'THCS';
         MathApp.op = 'both';
+        MathApp.tables = [2,3,4,5,6,7,8,9];
         ChemApp.scope = n <= 8 ? 'core' : 'hs';
       } else {
         MathApp.levelFilter = 'THPT';
+        MathApp.op = 'both';
+        MathApp.tables = [2,3,4,5,6,7,8,9,11,12,13,14,15];
         ChemApp.scope = 'hs';
       }
     } else {
       MathApp.levelFilter = 'all';
-    }
-    if ($('math-grade-badge')) {
-      $('math-grade-badge').textContent = g === 'all' ? 'Lớp 1 – 12' : `Đang chọn: Lớp ${g}`;
     }
   },
 
@@ -21834,6 +21906,9 @@ const App = {
   },
 
   go(subj) {
+    if (this.subject === 'eng' && subj !== 'eng' && EngApp.activeExam && !EngApp.activeExam.done && EngApp.tallyExam().answered > 0) {
+      if (!confirm('Thoát ra Menu chính sẽ đóng bài kiểm tra đang làm dở. Tiếp tục?')) return;
+    }
     this.playSound('click');
     MathApp.stopTimer();
     EngApp.stopAllAudioAndMic();
@@ -21844,12 +21919,14 @@ const App = {
       const el = $('view-' + s);
       if (el) el.hidden = s !== subj;
     });
-    document.querySelectorAll('.nav-tab').forEach((btn) => {
-      btn.classList.toggle('active', btn.getAttribute('data-nav') === subj);
-    });
-    document.querySelectorAll('.mob-nav-btn[data-mob-nav]').forEach((btn) => {
-      btn.classList.toggle('active', btn.getAttribute('data-mob-nav') === subj);
-    });
+    const backBtn = $('btn-back-home');
+    const subjLbl = $('active-subj-label');
+    const names = { math: '📐 Toán Học', eng: '🇬🇧 Tiếng Anh', chem: '🧪 Hóa Học' };
+    if (backBtn) backBtn.hidden = subj === 'home';
+    if (subjLbl) {
+      subjLbl.hidden = subj === 'home';
+      subjLbl.textContent = names[subj] || '';
+    }
     if (subj === 'home') this.renderHome();
     if (subj === 'math') MathApp.render();
     if (subj === 'chem') ChemApp.render();
@@ -21857,197 +21934,55 @@ const App = {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   },
 
-  quickLaunch(subj, actionFn) {
-    this.go(subj);
-    if (typeof actionFn === 'function') actionFn();
-  },
-
   renderHome() {
     const box = $('view-home');
     if (!box) return;
     const g = this.studentGrade;
     const gn = parseInt(g, 10);
+    const engGrade = !isNaN(gn) ? String(gn) : EngApp.curGrade;
     const dailyPct = Math.min(100, Math.round((this.stats.dailyDone / 15) * 100));
     const accTxt = this.stats.total > 0 ? Math.round((this.stats.ok / this.stats.total) * 100) + '%' : '—';
-    const engGrade = !isNaN(gn) ? String(gn) : '8';
-
-    // Contextual 1-click quick start descriptions tailored to student's chosen grade!
-    let mathQuickTitle = '✖️➗ Luyện Bảng Cửu Chương 2–9';
-    let mathTopicKey = 'thcs_basic';
-    let mathTopicLbl = '📘 Luyện 7 Hằng Đẳng Thức Lớp 8';
-    if (!isNaN(gn) && gn <= 2) {
-      mathQuickTitle = `➕➖ Tính nhẩm Cộng – Trừ Lớp ${gn}`;
-      mathTopicKey = 'primary_word_geo';
-      mathTopicLbl = '📏 Hình học & Toán có lời văn';
-    } else if (!isNaN(gn) && gn <= 5) {
-      mathQuickTitle = '✖️➗ Bảng Cửu Chương Nhân & Chia';
-      mathTopicKey = 'primary_frac';
-      mathTopicLbl = `🍰 Phân số, Thập phân & Phần trăm Lớp ${gn}`;
-    } else if (!isNaN(gn) && gn >= 10) {
-      mathQuickTitle = '⚡ Siêu nhẩm tốc độ 60 giây';
-      mathTopicKey = 'thpt_calc_prob';
-      mathTopicLbl = `🚀 Hàm số, Lôgarit, Đạo hàm & Xác suất Lớp ${gn}`;
-    } else if (gn === 9) {
-      mathTopicKey = 'thcs_adv';
-      mathTopicLbl = '🚀 Hệ thức Viète & Căn thức Ôn vào 10';
-    } else if (gn === 6 || gn === 7) {
-      mathTopicKey = 'thcs_num_eq';
-      mathTopicLbl = `🔢 Số nguyên, ƯCLN–BCNN & Phương trình Lớp ${gn}`;
-    }
-
-    const isPrimary = !isNaN(gn) && gn <= 5;
 
     box.innerHTML = `
-      <div class="hero-card">
-        <div class="hero-top">
-          <div style="flex:1 1 420px">
-            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px">
-              <span class="badge badge-stage">${this.getLevelBadge(this.stats.xp)}</span>
-              <span class="badge badge-easy">⭐ ${this.stats.xp} XP</span>
-              <span class="ftag">🔥 Chuỗi cao nhất: <b>${this.stats.bestStreak}</b></span>
-              <span class="ftag">🎯 Chính xác: <b>${accTxt}</b> (${this.stats.ok} câu đúng)</span>
+      <div class="home-clean-wrap">
+        <div class="home-header-compact">
+          <div>
+            <h1 style="margin:0;font-family:'Nunito','Be Vietnam Pro',sans-serif;font-size:clamp(1.2rem,2.6vw,1.5rem);font-weight:900">
+              Chọn Môn Học Để Bắt Đầu Ôn Tập
+            </h1>
+            <div style="font-size:0.82rem;color:var(--mu);margin-top:2px">
+              Đổi lớp ở góc trên bên phải · Tất cả 3 môn tự động đồng bộ theo lớp đã chọn
             </div>
-            <h1 class="hero-title">Không Gian Tự Học Toán · Hóa · Tiếng Anh</h1>
-            <p style="margin:0;color:var(--mu);font-size:0.94rem">
-              Thiết kế thân thiện dành riêng cho học sinh từ <b>Lớp 1 đến Lớp 12</b>: Toán 3 cấp kèm máy giải từng bước, Hóa học đủ <b>118 nguyên tố IUPAC</b>, và Tiếng Anh <b>4 kỹ năng Nghe – Nói (Micro AI) – Đọc – Viết</b>.
-            </p>
           </div>
-
-          <div class="daily-goal-box">
-            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.84rem;font-weight:800">
-              <span>🎯 Mục tiêu hôm nay</span>
-              <span style="color:var(--ok)">${this.stats.dailyDone} / 15 câu (${dailyPct}%)</span>
-            </div>
-            <div class="prog-track"><div class="prog-fill" style="width:${dailyPct}%"></div></div>
-            <div style="font-size:0.78rem;color:var(--mu);margin-top:6px">
-              ${this.stats.dailyDone >= 15 ? '🎉 Xuất sắc! Em đã hoàn thành mục tiêu hôm nay!' : `Chỉ còn ${15 - this.stats.dailyDone} câu nữa là hoàn thành mục tiêu ngày!`}
-            </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+            <span class="badge badge-easy">⭐ ${this.stats.xp} XP</span>
+            <span class="ftag">🎯 Hôm nay: <b>${this.stats.dailyDone}/15</b> (${dailyPct}%)</span>
+            <span class="ftag">✔ Chính xác: <b>${accTxt}</b></span>
           </div>
         </div>
 
-        <div class="grade-picker-strip">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
-            <b style="font-size:0.92rem">🎒 Bước 1: Em đang học Lớp mấy? (Bấm chọn để lọc bài đúng lớp của em)</b>
-            ${this.hideGuide ? `<button class="btn btn-sm btn-soft" onclick="App.toggleGuideBanner(false)">🧭 Hiện lại Hướng dẫn 3 bước</button>` : ''}
+        <div class="home-subject-grid">
+          <div class="home-subj-card math-card" role="button" tabindex="0" onclick="App.go('math')" onkeydown="if(event.key==='Enter'||event.key===' ')App.go('math')">
+            <div class="home-subj-icon">📐</div>
+            <h2 class="home-subj-title" style="color:var(--math)">Toán Học</h2>
+            <p class="home-subj-desc">Tính nhẩm, bảng cửu chương, chuyên đề Lớp 1–12, máy giải phương trình &amp; sổ tay công thức.</p>
+            <span class="btn btn-math btn-block">Vào môn Toán ❯</span>
           </div>
-          <div class="grade-pills-row">
-            <button class="gpill ${g === 'all' ? 'active' : ''}" onclick="App.setStudentGrade('all')">Tất cả 1–12</button>
-            ${['1','2','3','4','5','6','7','8','9','10','11','12'].map((num) => `
-              <button class="gpill ${g === num ? 'active' : ''}" onclick="App.setStudentGrade('${num}')">Lớp ${num}</button>
-            `).join('')}
+
+          <div class="home-subj-card eng-card" role="button" tabindex="0" onclick="App.go('eng')" onkeydown="if(event.key==='Enter'||event.key===' ')App.go('eng')">
+            <div class="home-subj-icon">🇬🇧</div>
+            <h2 class="home-subj-title" style="color:var(--eng)">Tiếng Anh</h2>
+            <p class="home-subj-desc">Trọn bộ Global Success Lớp ${engGrade}: SGK, Luyện Nghe, Luyện Nói (Micro), Đọc Hiểu, Viết &amp; Đề Thi.</p>
+            <span class="btn btn-eng btn-block">Vào môn Tiếng Anh ❯</span>
+          </div>
+
+          <div class="home-subj-card chem-card" role="button" tabindex="0" onclick="App.go('chem')" onkeydown="if(event.key==='Enter'||event.key===' ')App.go('chem')">
+            <div class="home-subj-icon">🧪</div>
+            <h2 class="home-subj-title" style="color:var(--chem)">Hóa Học</h2>
+            <p class="home-subj-desc">8 chế độ ôn tập IUPAC, Bảng tuần hoàn đủ 118 nguyên tố, Bảng tính tan &amp; Máy tính số Mol.</p>
+            <span class="btn btn-chem btn-block">Vào môn Hóa ❯</span>
           </div>
         </div>
-      </div>
-
-      ${!this.hideGuide ? `
-        <div class="guide-banner">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-            <b style="font-size:0.98rem;color:var(--ac)">🧭 Lần đầu sử dụng? Xem 3 bước cực dễ dưới đây:</b>
-            <button class="btn btn-sm btn-outline" onclick="App.toggleGuideBanner(true)">Thu gọn ✕</button>
-          </div>
-          <div class="guide-steps">
-            <div class="guide-step">
-              <div class="gstep-num">1</div>
-              <div style="font-size:0.86rem"><b>Chọn Lớp học ở trên</b><br><span style="color:var(--mu)">Toàn bộ 3 môn sẽ tự động chỉnh bài tập phù hợp với lớp của em.</span></div>
-            </div>
-            <div class="guide-step">
-              <div class="gstep-num">2</div>
-              <div style="font-size:0.86rem"><b>Bấm thẳng vào bài muốn ôn</b><br><span style="color:var(--mu)">Mỗi thẻ môn học bên dưới đều có sẵn các nút "Học nhanh 1 chạm".</span></div>
-            </div>
-            <div class="guide-step">
-              <div class="gstep-num">3</div>
-              <div style="font-size:0.86rem"><b>Nghe mẫu · Đọc Micro · Xem giải thích</b><br><span style="color:var(--mu)">Bấm 🔊 để nghe, 🎙️ để đọc tiếng Anh chấm điểm, và xem lời giải sau mỗi câu!</span></div>
-            </div>
-          </div>
-        </div>
-      ` : ''}
-
-      <div class="subject-grid">
-        <!-- MÔN TOÁN -->
-        <article class="subj-card math-card">
-          <div>
-            <div class="subj-head">
-              <div class="subj-icon">📐</div>
-              <div>
-                <span class="ftag" style="color:var(--math)">Tiểu học · THCS · THPT</span>
-                <h2 style="margin:3px 0 0;font-family:'Nunito',sans-serif;font-size:1.35rem">Môn Toán Học</h2>
-              </div>
-            </div>
-            <p style="margin:0;color:var(--mu);font-size:0.89rem">
-              Tính nhẩm 4 phép tính, Phân số, Hình học, Hằng đẳng thức, Phương trình – Viète, Đạo hàm – Lôgarit &amp; Máy giải toán từng bước.
-            </p>
-            <div class="quick-action-list">
-              <button class="qa-btn" onclick="App.quickLaunch('math', ()=>MathApp.quickStartMental('${g}'))">
-                <span>${mathQuickTitle}</span><span>❯</span>
-              </button>
-              <button class="qa-btn" onclick="App.quickLaunch('math', ()=>MathApp.openTopicDirect('${mathTopicKey}'))">
-                <span>${mathTopicLbl}</span><span>❯</span>
-              </button>
-              <button class="qa-btn" onclick="App.quickLaunch('math', ()=>MathApp.switchTab('tools'))">
-                <span>🧮 Máy giải PT bậc 1, bậc 2, Hệ PT &amp; ƯCLN</span><span>❯</span>
-              </button>
-            </div>
-          </div>
-          <button class="btn btn-math btn-block" onclick="App.go('math')">Vào Phòng Học Toán ❯</button>
-        </article>
-
-        <!-- MÔN HÓA -->
-        <article class="subj-card chem-card">
-          <div>
-            <div class="subj-head">
-              <div class="subj-icon">🧪</div>
-              <div>
-                <span class="ftag" style="color:var(--chem)">Đủ 118 Nguyên Tố IUPAC</span>
-                <h2 style="margin:3px 0 0;font-family:'Nunito',sans-serif;font-size:1.35rem">Môn Hóa Học</h2>
-              </div>
-            </div>
-            <p style="margin:0;color:var(--mu);font-size:0.89rem">
-              ${isPrimary
-                ? '🌟 Làm quen Khoa học tự nhiên: Khám phá Bảng tuần hoàn 118 nguyên tố rực rỡ sắc màu và nghe phát âm quốc tế!'
-                : 'Bảng tuần hoàn 118 nguyên tố tương tác, Hóa trị, Danh pháp IUPAC 2 chiều, Cân bằng PTHH, Bảng tính tan &amp; Máy tính Mol.'}
-            </p>
-            <div class="quick-action-list">
-              <button class="qa-btn" onclick="App.quickLaunch('chem', ()=>ChemApp.switchTab('ptable'))">
-                <span>🧱 Khám phá Bảng Tuần Hoàn 118 Nguyên Tố</span><span>❯</span>
-              </button>
-              <button class="qa-btn" onclick="App.quickLaunch('chem', ()=>{ChemApp.switchTab('play');ChemApp.startGame('valency');})">
-                <span>⚡ Trò chơi Ôn Hóa Trị &amp; Danh Pháp IUPAC</span><span>❯</span>
-              </button>
-              <button class="qa-btn" onclick="App.quickLaunch('chem', ()=>ChemApp.switchTab('solub'))">
-                <span>💧 Bảng Tính Tan &amp; Máy Tính Mol Tự Động</span><span>❯</span>
-              </button>
-            </div>
-          </div>
-          <button class="btn btn-chem btn-block" onclick="App.go('chem')">Vào Phòng Học Hóa ❯</button>
-        </article>
-
-        <!-- MÔN TIẾNG ANH -->
-        <article class="subj-card eng-card">
-          <div>
-            <div class="subj-head">
-              <div class="subj-icon">🇬🇧</div>
-              <div>
-                <span class="ftag" style="color:var(--eng)">Đủ 4 Kỹ Năng · Lớp 1 – 12</span>
-                <h2 style="margin:3px 0 0;font-family:'Nunito',sans-serif;font-size:1.35rem">Tiếng Anh (Lớp ${engGrade})</h2>
-              </div>
-            </div>
-            <p style="margin:0;color:var(--mu);font-size:0.89rem">
-              Trọn bộ 170 Units SGK <b>Global Success Lớp 1–12</b> với đủ 4 kỹ năng: <b>Nghe</b> · <b>Nói (Chấm phát âm Micro)</b> · <b>Đọc hiểu</b> · <b>Viết &amp; Xếp câu</b>.
-            </p>
-            <div class="quick-action-list">
-              <button class="qa-btn" onclick="App.quickLaunch('eng', ()=>{EngApp.selectGrade('${engGrade}');EngApp.switchTab('units');})">
-                <span>📘 Học từ vựng &amp; bài SGK Tiếng Anh Lớp ${engGrade}</span><span>❯</span>
-              </button>
-              <button class="qa-btn" onclick="App.quickLaunch('eng', ()=>{EngApp.selectGrade('${engGrade}');EngApp.switchTab('speaking');})">
-                <span>🎙️ Luyện Nói &amp; Đọc Phát Âm Qua Micro (Lớp ${engGrade})</span><span>❯</span>
-              </button>
-              <button class="qa-btn" onclick="App.quickLaunch('eng', ()=>{EngApp.selectGrade('${engGrade}');EngApp.switchTab('reading');})">
-                <span>📖 Luyện Đọc Hiểu &amp; Nghe Băng (Lớp ${engGrade})</span><span>❯</span>
-              </button>
-            </div>
-          </div>
-          <button class="btn btn-eng btn-block" onclick="App.go('eng')">Vào Phòng Tiếng Anh Lớp ${engGrade} ❯</button>
-        </article>
       </div>
     `;
   }
@@ -22120,12 +22055,11 @@ const MathApp = {
     this.startTopicQuiz(topicKey);
   },
 
+  showMulDivSetup: false,
+
   render() {
     const box = $('math-content');
     if (!box) return;
-    if ($('math-grade-badge')) {
-      $('math-grade-badge').textContent = App.studentGrade === 'all' ? 'Mọi cấp học' : `Lớp ${App.studentGrade}`;
-    }
     if (this.tab === 'muldiv') this.renderMulDiv(box);
     else if (this.tab === 'topics') this.renderTopics(box);
     else if (this.tab === 'tools') this.renderTools(box);
@@ -22279,9 +22213,10 @@ const MathApp = {
     return shuffleArr([...set]).map(String);
   },
 
-  startMulDiv(customQs = null) {
-    App.playSound('click');
+  startMulDiv(customQs = null, silent = false) {
+    if (!silent) App.playSound('click');
     this.stopTimer();
+    this.showMulDivSetup = false;
     const isBlitz = !customQs && this.ansMode === 'blitz60';
     const qs = customQs || Array.from({ length: isBlitz ? 80 : this.qCount }, () => this.genSingleMulDivQuestion());
     this.session = {
@@ -22306,58 +22241,71 @@ const MathApp = {
   },
 
   renderMulDiv(box) {
-    if (!this.session) {
+    // Auto-start immediately so students see Question 1 right at the top without scrolling!
+    if (!this.session && !this.showMulDivSetup) {
+      this.startMulDiv(null, true);
+      return;
+    }
+
+    const presetStrip = `
+      <div class="compact-toolbar">
+        <div class="chip-group" style="margin:0">
+          <button class="chip ${this.op === 'addsub' && this.addMax === 20 ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="MathApp.presetQuick('add20')">+− Phạm vi 20</button>
+          <button class="chip ${this.op === 'addsub' && this.addMax === 100 ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="MathApp.presetQuick('add100')">+− Phạm vi 100</button>
+          <button class="chip ${this.op === 'both' && this.ansMode !== 'blitz60' && this.tables.length <= 8 ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="MathApp.presetQuick('mul29')">×÷ Bảng 2–9</button>
+          <button class="chip ${this.ansMode === 'blitz60' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="MathApp.presetQuick('blitz')">⚡ Đua 60s</button>
+          <button class="chip ${this.op === 'mul' && this.tables[0] === 11 ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="MathApp.presetQuick('pro19')">🚀 Bảng 11–19</button>
+        </div>
+        <button class="btn btn-sm ${this.showMulDivSetup ? 'btn-math' : 'btn-outline'}" onclick="MathApp.showMulDivSetup=!MathApp.showMulDivSetup;MathApp.render()">
+          ${this.showMulDivSetup ? '✕ Đóng cài đặt' : '⚙️ Tùy chỉnh'}
+        </button>
+      </div>
+    `;
+
+    if (this.showMulDivSetup) {
       App.enterHandler = null;
       const allNums = [2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19];
       box.innerHTML = `
+        ${presetStrip}
         <div class="card">
-          <h2 style="margin:0 0 6px;font-family:'Nunito',sans-serif">⚡ Vào Học Nhanh 1 Chạm (Không cần cài đặt phức tạp)</h2>
-          <p style="margin:0 0 14px;color:var(--mu);font-size:0.9rem">Bấm chọn 1 trong 5 chế độ dựng sẵn bên dưới để bắt đầu làm bài ngay lập tức:</p>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:20px">
-            <button class="btn btn-soft" style="justify-content:flex-start;padding:13px 15px" onclick="MathApp.presetQuick('add20')">🌱 Cộng – Trừ phạm vi 20 (Lớp 1)</button>
-            <button class="btn btn-soft" style="justify-content:flex-start;padding:13px 15px" onclick="MathApp.presetQuick('add100')">➕ Cộng – Trừ phạm vi 100 (Lớp 2)</button>
-            <button class="btn btn-math" style="justify-content:flex-start;padding:13px 15px" onclick="MathApp.presetQuick('mul29')">✖️➗ Cửu chương chuẩn 2 → 9</button>
-            <button class="btn btn-warn" style="justify-content:flex-start;padding:13px 15px" onclick="MathApp.presetQuick('blitz')">⚡ Đua tốc độ 60 giây!</button>
-            <button class="btn btn-outline" style="justify-content:flex-start;padding:13px 15px" onclick="MathApp.presetQuick('pro19')">🚀 Siêu nhẩm bảng 11 → 19</button>
-          </div>
-
-          <details style="background:var(--sf-2);border:1px solid var(--ln);border-radius:16px;padding:15px">
-            <summary style="cursor:pointer;font-weight:800;color:var(--math)">⚙️ Hoặc tự tùy chỉnh Phép tính, Bảng số &amp; Số lượng câu hỏi (Bấm để mở)</summary>
-            <div style="margin-top:14px">
-              <b>1. Chọn nhóm phép tính:</b>
-              <div class="chip-group">
+          <div style="display:grid;gap:10px">
+            <div>
+              <b>1. Nhóm phép tính:</b>
+              <div class="chip-group" style="margin:6px 0 0">
                 <button class="chip ${this.op === 'addsub' ? 'sel' : ''}" onclick="MathApp.op='addsub';MathApp.render()">➕➖ Cộng &amp; Trừ</button>
                 <button class="chip ${this.op === 'mul' ? 'sel' : ''}" onclick="MathApp.op='mul';MathApp.render()">✖️ Chỉ phép Nhân</button>
                 <button class="chip ${this.op === 'div' ? 'sel' : ''}" onclick="MathApp.op='div';MathApp.render()">➗ Chỉ phép Chia</button>
                 <button class="chip ${this.op === 'both' ? 'sel' : ''}" onclick="MathApp.op='both';MathApp.render()">🔄 Trộn Nhân &amp; Chia</button>
               </div>
-
-              ${this.op === 'addsub' ? `
+            </div>
+            ${this.op === 'addsub' ? `
+              <div>
                 <b>2. Phạm vi Cộng – Trừ:</b>
-                <div class="chip-group">
+                <div class="chip-group" style="margin:6px 0 0">
                   ${[20, 100, 1000].map((m) => `<button class="chip ${this.addMax === m ? 'sel' : ''}" onclick="MathApp.addMax=${m};MathApp.render()">Phạm vi ${m}</button>`).join('')}
                 </div>
-              ` : `
-                <b>2. Chọn các bảng cửu chương muốn ôn:</b>
-                <div class="chip-group">
-                  ${allNums.map((n) => `<button class="chip ${this.tables.includes(n) ? 'sel' : ''}" onclick="MathApp.toggleTable(${n})">Bảng ${n}</button>`).join('')}
+              </div>
+            ` : `
+              <div>
+                <b>2. Chọn bảng cửu chương:</b>
+                <div class="chip-group" style="margin:6px 0 0">
+                  ${allNums.map((n) => `<button class="chip ${this.tables.includes(n) ? 'sel' : ''}" style="padding:5px 10px" onclick="MathApp.toggleTable(${n})">${n}</button>`).join('')}
                 </div>
-              `}
-
+              </div>
+            `}
+            <div>
               <b>3. Dạng câu hỏi &amp; Cách trả lời:</b>
-              <div class="chip-group">
+              <div class="chip-group" style="margin:6px 0 4px">
                 <button class="chip ${this.qStyle === 'direct' ? 'sel' : ''}" onclick="MathApp.qStyle='direct';MathApp.render()">Tính trực tiếp</button>
                 <button class="chip ${this.qStyle === 'findx' ? 'sel' : ''}" onclick="MathApp.qStyle='findx';MathApp.render()">Tìm x</button>
-                <button class="chip ${this.qStyle === 'mix' ? 'sel' : ''}" onclick="MathApp.qStyle='mix';MathApp.render()">Tổng hợp (có toán đố)</button>
-              </div>
-              <div class="chip-group">
-                <button class="chip ${this.ansMode === 'input' ? 'sel' : ''}" onclick="MathApp.ansMode='input';MathApp.render()">⌨️ Tự gõ số + Bàn phím ảo</button>
-                <button class="chip ${this.ansMode === 'mcq' ? 'sel' : ''}" onclick="MathApp.ansMode='mcq';MathApp.render()">🎯 Trắc nghiệm 4 đáp án</button>
+                <button class="chip ${this.qStyle === 'mix' ? 'sel' : ''}" onclick="MathApp.qStyle='mix';MathApp.render()">Tổng hợp</button>
+                <button class="chip ${this.ansMode === 'input' ? 'sel' : ''}" onclick="MathApp.ansMode='input';MathApp.render()">⌨️ Tự gõ số</button>
+                <button class="chip ${this.ansMode === 'mcq' ? 'sel' : ''}" onclick="MathApp.ansMode='mcq';MathApp.render()">🎯 Trắc nghiệm A–D</button>
                 <button class="chip ${this.ansMode === 'blitz60' ? 'sel' : ''}" onclick="MathApp.ansMode='blitz60';MathApp.render()">⚡ Đua 60 giây</button>
               </div>
-              <button class="btn btn-math btn-block" onclick="MathApp.startMulDiv()">🚀 Bắt đầu theo cài đặt này</button>
             </div>
-          </details>
+            <button class="btn btn-math btn-block" onclick="MathApp.startMulDiv()">🚀 Áp dụng &amp; Làm bài ngay</button>
+          </div>
         </div>
       `;
       return;
@@ -22369,17 +22317,18 @@ const MathApp = {
       const totalDone = s.isBlitz ? s.idx : s.qs.length;
       const pct = totalDone > 0 ? Math.round((s.score / totalDone) * 100) : 0;
       box.innerHTML = `
+        ${presetStrip}
         <div class="card quiz-box" style="text-align:center">
-          <div style="font-size:3.5rem">${pct >= 80 ? '🏆' : '🌟'}</div>
-          <h2 style="margin:6px 0;font-family:'Nunito',sans-serif">Hoàn Thành Bài Luyện Tính Nhẩm!</h2>
+          <div style="font-size:2.8rem">${pct >= 80 ? '🏆' : '🌟'}</div>
+          <h2 style="margin:4px 0;font-family:'Nunito',sans-serif">Hoàn Thành Bài Luyện Tính Nhẩm!</h2>
           <div class="q-stage">
-            <div style="font-size:3rem;font-weight:900;color:var(--math);font-family:'Nunito',sans-serif">${s.score} / ${totalDone}</div>
+            <div style="font-size:2.6rem;font-weight:900;color:var(--math);font-family:'Nunito',sans-serif">${s.score} / ${totalDone}</div>
             <div style="color:var(--mu);font-weight:700">Chính xác ${pct}% · Điểm thang 10: <b>${totalDone ? ((s.score / totalDone) * 10).toFixed(1) : '0.0'}</b></div>
           </div>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
             <button class="btn btn-math" onclick="MathApp.startMulDiv()">🔄 Làm lượt mới</button>
             ${s.wrongs.length ? `<button class="btn btn-warn" onclick="MathApp.retryMulDivWrongs()">🎯 Sửa ${s.wrongs.length} câu sai</button>` : ''}
-            <button class="btn btn-outline" onclick="MathApp.session=null;MathApp.stopTimer();MathApp.render()">⚙️ Đổi chế độ</button>
+            <button class="btn btn-outline" onclick="MathApp.showMulDivSetup=true;MathApp.stopTimer();MathApp.render()">⚙️ Đổi chế độ</button>
           </div>
         </div>
       `;
@@ -22389,17 +22338,17 @@ const MathApp = {
     const q = s.qs[s.idx];
     const useMcq = this.ansMode !== 'input' || q.opts.includes('>');
     box.innerHTML = `
+      ${presetStrip}
       <div class="card quiz-box" id="math-quiz-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px;flex-wrap:wrap">
-          <button class="btn btn-sm btn-outline" onclick="MathApp.session=null;MathApp.stopTimer();MathApp.render()">❮ Quay lại</button>
-          <div style="display:flex;gap:8px;align-items:center">
-            ${s.isBlitz ? `<span class="badge badge-stage" style="font-size:0.9rem">⏱️ <span id="math-blitz-timer">${s.timeLeft}s</span></span>` : `<span class="ftag">Câu ${s.idx + 1}/${s.qs.length}</span>`}
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:6px;flex-wrap:wrap">
+          <span style="font-size:0.82rem;font-weight:700;color:var(--mu)">${escHtml(q.subPrompt)}</span>
+          <div style="display:flex;gap:6px;align-items:center">
+            ${s.isBlitz ? `<span class="badge badge-stage" style="font-size:0.86rem">⏱️ <span id="math-blitz-timer">${s.timeLeft}s</span></span>` : `<span class="ftag">Câu <b>${s.idx + 1}/${s.qs.length}</b></span>`}
             <span class="ftag">Đúng: <b>${s.score}</b></span>
-            <span class="ftag">🔥 Chuỗi: <b>${s.streak}</b></span>
+            <span class="ftag">🔥 <b>${s.streak}</b></span>
           </div>
         </div>
         <div class="q-stage">
-          <div style="font-size:0.82rem;font-weight:700;color:var(--mu)">${escHtml(q.subPrompt)}</div>
           ${q.promptHtml}
         </div>
         ${useMcq ? `
@@ -22408,7 +22357,7 @@ const MathApp = {
               let cls = '';
               if (s.checking) cls = opt === q.ansStr ? 'ok' : (s.picked === k ? 'no' : '');
               return `<button class="mcq-opt ${cls}" ${s.checking ? 'disabled' : ''} onclick="MathApp.pickMulDiv(${k})">
-                <span class="opt-letter">${'ABCD'[k]}</span><span style="font-size:1.12rem">${escHtml(opt)}</span>
+                <span class="opt-letter">${'ABCD'[k]}</span><span style="font-size:1.1rem">${escHtml(opt)}</span>
               </button>`;
             }).join('')}
           </div>
@@ -22598,35 +22547,24 @@ const MathApp = {
       App.enterHandler = null;
       const allMeta = this.getAllTopicsMeta().filter((m) => this.levelFilter === 'all' || m.level === this.levelFilter);
       box.innerHTML = `
+        <div class="compact-toolbar">
+          <div class="chip-group" style="margin:0">
+            ${[['all','Tất cả cấp'],['Tiểu học','🌱 Tiểu học'],['THCS','📘 THCS'],['THPT','🎓 THPT']].map(([val, lbl]) => `
+              <button class="chip ${this.levelFilter === val ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="MathApp.levelFilter='${val}';MathApp.render()">${lbl}</button>
+            `).join('')}
+          </div>
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+            <select class="select-input" style="padding:5px 9px;font-size:0.81rem" onchange="MathApp.idJudge=this.value;MathApp.render()" aria-label="Cách chấm bài">
+              <option value="instant" ${this.idJudge === 'instant' ? 'selected' : ''}>⚡ Chấm ngay từng câu</option>
+              <option value="submit" ${this.idJudge === 'submit' ? 'selected' : ''}>📝 Làm hết rồi nộp bài</option>
+              <option value="drill" ${this.idJudge === 'drill' ? 'selected' : ''}>⌨️ Tự gõ Hằng đẳng thức</option>
+            </select>
+            <select class="select-input" style="padding:5px 9px;font-size:0.81rem" onchange="MathApp.idCount=parseInt(this.value,10);MathApp.render()" aria-label="Số câu">
+              ${[8, 12, 20].map((c) => `<option value="${c}" ${this.idCount === c ? 'selected' : ''}>${c} câu/đề</option>`).join('')}
+            </select>
+          </div>
+        </div>
         <div class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-            <div>
-              <h2 style="margin:0;font-family:'Nunito',sans-serif">📚 Chuyên Đề Toán Học Từ Lớp 1 Đến Lớp 12</h2>
-              <p style="margin:2px 0 0;color:var(--mu);font-size:0.88rem">Chọn cấp học và bấm trực tiếp vào chuyên đề muốn luyện (mọi câu đều có lời giải từng bước!).</p>
-            </div>
-            <div class="chip-group" style="margin:0">
-              ${[['all','Tất cả'],['Tiểu học','🌱 Tiểu học (1–5)'],['THCS','📘 THCS (6–9)'],['THPT','🎓 THPT (10–12)']].map(([val, lbl]) => `
-                <button class="chip ${this.levelFilter === val ? 'sel' : ''}" onclick="MathApp.levelFilter='${val}';MathApp.render()">${lbl}</button>
-              `).join('')}
-            </div>
-          </div>
-
-          <div style="background:var(--sf-2);border:1px solid var(--ln);border-radius:14px;padding:12px 14px;margin-bottom:16px;display:flex;gap:16px;flex-wrap:wrap;align-items:center">
-            <div>
-              <b style="font-size:0.84rem">Cách chấm bài:</b>
-              <div class="chip-group" style="margin:5px 0 0">
-                <button class="chip ${this.idJudge === 'instant' ? 'sel' : ''}" onclick="MathApp.idJudge='instant';MathApp.render()">⚡ Chọn là biết kết quả &amp; giải thích ngay</button>
-                <button class="chip ${this.idJudge === 'submit' ? 'sel' : ''}" onclick="MathApp.idJudge='submit';MathApp.render()">📝 Làm hết đề rồi nộp bài (thang 10)</button>
-                <button class="chip ${this.idJudge === 'drill' ? 'sel' : ''}" onclick="MathApp.idJudge='drill';MathApp.render()">⌨️ Tự gõ biểu thức (Hằng đẳng thức)</button>
-              </div>
-            </div>
-            <div>
-              <b style="font-size:0.84rem">Số câu:</b>
-              <div class="chip-group" style="margin:5px 0 0">
-                ${[8, 12, 20].map((c) => `<button class="chip ${this.idCount === c ? 'sel' : ''}" onclick="MathApp.idCount=${c};MathApp.render()">${c} câu</button>`).join('')}
-              </div>
-            </div>
-          </div>
 
           <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px">
             ${allMeta.map((m) => `
@@ -22954,10 +22892,28 @@ const MathApp = {
   /* ---------- TAB 4: FULL FORMULA HANDBOOK ---------- */
   renderHandbook(box) {
     App.enterHandler = null;
-    let bodyHtml = '';
+    box.innerHTML = `
+      <div class="compact-toolbar">
+        <div class="chip-group" style="margin:0">
+          <button class="chip ${this.hbFilter === 'identities' ? 'sel' : ''}" style="padding:6px 11px;font-size:0.82rem" onclick="MathApp.hbFilter='identities';MathApp.render()">📐 Công Thức 3 Cấp</button>
+          <button class="chip ${this.hbFilter === 'mul' ? 'sel' : ''}" style="padding:6px 11px;font-size:0.82rem" onclick="MathApp.hbFilter='mul';MathApp.render()">✖️ Bảng Nhân (2–12)</button>
+          <button class="chip ${this.hbFilter === 'div' ? 'sel' : ''}" style="padding:6px 11px;font-size:0.82rem" onclick="MathApp.hbFilter='div';MathApp.render()">➗ Bảng Chia (2–12)</button>
+        </div>
+        ${this.hbFilter === 'identities' ? `
+          <input id="math-hb-search" type="search" class="search-input" style="padding:6px 11px;font-size:0.85rem" placeholder="🔍 Tìm công thức (Viète, đạo hàm...)" value="${escHtml(this.hbSearch)}" oninput="MathApp.hbSearch=this.value;MathApp.renderHandbookBody()">
+        ` : ''}
+      </div>
+      <div id="math-hb-body"></div>
+    `;
+    this.renderHandbookBody();
+  },
+
+  renderHandbookBody() {
+    const target = $('math-hb-body');
+    if (!target) return;
     if (this.hbFilter === 'mul' || this.hbFilter === 'div') {
       const isM = this.hbFilter === 'mul';
-      bodyHtml = `
+      target.innerHTML = `
         <div class="mul-grid">
           ${[2,3,4,5,6,7,8,9,10,11,12].map((a) => `
             <div class="mul-card">
@@ -22972,50 +22928,37 @@ const MathApp = {
           `).join('')}
         </div>
       `;
-    } else {
-      const allSecs = [
-        MATH_EXTRA.handbook.primary_core,
-        MATH_DATA.handbook.thcs_basic,
-        MATH_EXTRA.handbook.thcs_eq_geo,
-        MATH_DATA.handbook.thcs_adv,
-        MATH_DATA.handbook.thpt_newton,
-        MATH_DATA.handbook.thpt_trig,
-        MATH_EXTRA.handbook.thpt_calc
-      ];
-      const kw = this.hbSearch.trim().toLowerCase();
-      bodyHtml = allSecs.map((sec) => {
-        const list = sec.formulas.filter((f) => !kw || [f.name, f.lhs, f.rhs, f.tip].some((s) => s.toLowerCase().includes(kw)));
-        if (!list.length) return '';
-        return `
-          <div class="card">
-            <h3 style="margin:0 0 4px;color:var(--math)">${sec.title}</h3>
-            <p style="margin:0 0 12px;color:var(--mu);font-size:0.86rem">${sec.subtitle}</p>
-            ${list.map((f) => `
-              <div class="formula-card">
-                <div style="font-weight:800;font-size:0.95rem">${f.name}</div>
-                <div class="formula-eq">${f.lhs} = ${f.rhs}</div>
-                <div style="font-size:0.87rem;color:var(--tx-2)"><b>Ví dụ:</b> ${f.ex}</div>
-                <div style="font-size:0.82rem;color:var(--mu);margin-top:3px">💡 <i>${f.tip}</i></div>
-              </div>
-            `).join('')}
-          </div>
-        `;
-      }).join('');
+      return;
     }
-
-    box.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px">
-        <div class="chip-group" style="margin:0">
-          <button class="chip ${this.hbFilter === 'identities' ? 'sel' : ''}" onclick="MathApp.hbFilter='identities';MathApp.render()">📐 Sổ Tay Công Thức 3 Cấp (40+ Công thức)</button>
-          <button class="chip ${this.hbFilter === 'mul' ? 'sel' : ''}" onclick="MathApp.hbFilter='mul';MathApp.render()">✖️ Bảng Nhân (2 → 12)</button>
-          <button class="chip ${this.hbFilter === 'div' ? 'sel' : ''}" onclick="MathApp.hbFilter='div';MathApp.render()">➗ Bảng Chia (2 → 12)</button>
+    const allSecs = [
+      MATH_EXTRA.handbook.primary_core,
+      MATH_DATA.handbook.thcs_basic,
+      MATH_EXTRA.handbook.thcs_eq_geo,
+      MATH_DATA.handbook.thcs_adv,
+      MATH_DATA.handbook.thpt_newton,
+      MATH_DATA.handbook.thpt_trig,
+      MATH_EXTRA.handbook.thpt_calc
+    ];
+    const kw = this.hbSearch.trim().toLowerCase();
+    const html = allSecs.map((sec) => {
+      const list = sec.formulas.filter((f) => !kw || [f.name, f.lhs, f.rhs, f.tip].some((s) => s.toLowerCase().includes(kw)));
+      if (!list.length) return '';
+      return `
+        <div class="card">
+          <h3 style="margin:0 0 4px;color:var(--math)">${sec.title}</h3>
+          <p style="margin:0 0 10px;color:var(--mu);font-size:0.84rem">${sec.subtitle}</p>
+          ${list.map((f) => `
+            <div class="formula-card">
+              <div style="font-weight:800;font-size:0.93rem">${f.name}</div>
+              <div class="formula-eq">${f.lhs} = ${f.rhs}</div>
+              <div style="font-size:0.86rem;color:var(--tx-2)"><b>Ví dụ:</b> ${f.ex}</div>
+              <div style="font-size:0.81rem;color:var(--mu);margin-top:2px">💡 <i>${f.tip}</i></div>
+            </div>
+          `).join('')}
         </div>
-        ${this.hbFilter === 'identities' ? `
-          <input type="search" class="search-input" placeholder="🔍 Tìm công thức (Viète, đạo hàm, diện tích...)" value="${escHtml(this.hbSearch)}" oninput="MathApp.hbSearch=this.value;MathApp.render()">
-        ` : ''}
-      </div>
-      ${bodyHtml}
-    `;
+      `;
+    }).join('');
+    target.innerHTML = html || `<div class="card" style="text-align:center;color:var(--mu)">Không tìm thấy công thức phù hợp với "${escHtml(this.hbSearch)}".</div>`;
   }
 };
 
@@ -23150,7 +23093,9 @@ const ChemApp = {
 
     if (mode === 'mass') {
       const norm = val.replace(',', '.');
-      return norm === qObj.a
+      const numVal = Number(norm);
+      const isOkNum = /^[+-]?\d+(\.\d+)?$/.test(norm) && !isNaN(numVal) && Math.abs(numVal - parseFloat(qObj.a)) < 1e-6;
+      return isOkNum
         ? { ok: true, type: 'perfect', msg: `Chính xác! ${qObj.hint}` }
         : { ok: false, msg: `Chưa đúng! Cách tính: ${qObj.hint}` };
     }
@@ -23252,38 +23197,33 @@ const ChemApp = {
         ['calc_prob', '8. GIẢI TOÁN MOL · NỒNG ĐỘ · NHẬN BIẾT', 'Bài tập điều kiện chuẩn 24,79 L/mol, CM, C%, hiệu suất']
       ];
       box.innerHTML = `
-        <div class="chem-glass-card quiz-box" style="text-align:center">
+        <div class="compact-toolbar">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+            <b style="font-size:0.81rem;color:var(--chem)">Phạm vi:</b>
+            <button class="chip ${this.scope === 'core' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="ChemApp.scope='core';ChemApp.render()">📘 22 cơ bản</button>
+            <button class="chip ${this.scope === 'hs' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="ChemApp.scope='hs';ChemApp.render()">🚀 45 trọng tâm</button>
+            <button class="chip ${this.scope === 'all' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="ChemApp.scope='all';ChemApp.render()">🌍 Đủ 118 NT</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+            <b style="font-size:0.81rem;color:var(--chem)">Cách làm:</b>
+            <button class="chip ${this.inputType === 'type' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="ChemApp.inputType='type';ChemApp.render()">⌨️ Tự gõ</button>
+            <button class="chip ${this.inputType === 'mcq' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.8rem" onclick="ChemApp.inputType='mcq';ChemApp.render()">🎯 Trắc nghiệm</button>
+          </div>
+        </div>
+        <div class="chem-glass-card">
           ${(!isNaN(gn) && gn <= 5) ? `
-            <div class="tip-box" style="text-align:left;margin-top:0">
-              🌟 <b>Gợi ý cho học sinh Tiểu học (Lớp ${gn}):</b> Môn Hóa học chính thức học sâu từ cấp THCS. Các em có thể chuyển sang tab <b>🧱 Bảng Tuần Hoàn 118 Nguyên Tố</b> để khám phá màu sắc &amp; nghe phát âm các chất trong tự nhiên, hoặc chọn chế độ <b>🎯 Trắc nghiệm</b> bên dưới để chơi thử nhé!
+            <div class="tip-box" style="margin:0 0 10px;padding:8px 12px;font-size:0.84rem">
+              🌟 <b>Lớp ${gn}:</b> Em có thể chọn chế độ <b>🎯 Trắc nghiệm</b> hoặc xem tab <b>🧱 Bảng Tuần Hoàn 118 NT</b> để làm quen trước nhé!
             </div>
           ` : ''}
-          <div style="font-size:3.4rem;line-height:1;margin-bottom:6px">🧪</div>
-          <h2 style="margin:0 0 6px;font-family:'Nunito',sans-serif;font-size:1.75rem;font-weight:900">Phòng Luyện Tập Hóa Học IUPAC</h2>
-          <p style="margin:0 0 14px;color:var(--mu);font-size:0.9rem">Đã cập nhật đầy đủ <b>118 nguyên tố</b>, sửa sạch mọi lỗi chấm điểm và bổ sung phát âm chuẩn quốc tế!</p>
-
-          <div style="text-align:left;background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:14px;margin-bottom:14px">
-            <b>1. Chọn phạm vi nguyên tố (cho mục 1, 2, 3):</b>
-            <div class="chip-group" style="margin-bottom:10px">
-              <button class="chip ${this.scope === 'core' ? 'sel' : ''}" onclick="ChemApp.scope='core';ChemApp.render()">📘 Cơ bản THCS (22 chất cốt lõi)</button>
-              <button class="chip ${this.scope === 'hs' ? 'sel' : ''}" onclick="ChemApp.scope='hs';ChemApp.render()">🚀 Trọng tâm THCS–THPT (45 nguyên tố + 17 gốc)</button>
-              <button class="chip ${this.scope === 'all' ? 'sel' : ''}" onclick="ChemApp.scope='all';ChemApp.render()">🌍 Đủ 118 Nguyên tố Bảng tuần hoàn (35 câu/lượt)</button>
-            </div>
-            <b>2. Chọn hình thức làm bài:</b>
-            <div class="chip-group" style="margin-bottom:0">
-              <button class="chip ${this.inputType === 'type' ? 'sel' : ''}" onclick="ChemApp.inputType='type';ChemApp.render()">⌨️ Tự gõ đáp án (rèn chính tả &amp; viết hoa)</button>
-              <button class="chip ${this.inputType === 'mcq' ? 'sel' : ''}" onclick="ChemApp.inputType='mcq';ChemApp.render()">🎯 Trắc nghiệm 4 đáp án A – B – C – D</button>
-            </div>
-          </div>
-
-          <div style="display:grid;gap:9px">
+          <div class="chem-modes-grid">
             ${modes.map(([m, title, desc]) => `
-              <button class="btn btn-outline btn-block" style="justify-content:space-between;padding:13px 16px;border-radius:15px;text-align:left" onclick="ChemApp.startGame('${m}')">
+              <button class="chem-mode-btn" onclick="ChemApp.startGame('${m}')">
                 <span>
-                  <div style="font-weight:900;font-size:0.95rem">${title}</div>
-                  <div style="font-weight:500;font-size:0.79rem;color:var(--mu)">${desc}</div>
+                  <div style="font-weight:900;font-size:0.9rem">${title}</div>
+                  <div style="font-weight:500;font-size:0.78rem;color:var(--mu);margin-top:2px">${desc}</div>
                 </span>
-                <span style="font-size:1.15rem;color:var(--chem)">❯</span>
+                <span style="font-size:1.1rem;color:var(--chem);flex-shrink:0">❯</span>
               </button>
             `).join('')}
           </div>
@@ -23342,8 +23282,8 @@ const ChemApp = {
           <div style="font-size:0.84rem;color:var(--mu)">${escHtml(q.sub || '')}</div>
           ${q.speakTxt && (q.mode === 'symbol' || g.checking) ? `
             <div style="display:flex;gap:6px">
-              <button class="btn btn-sm btn-soft" type="button" onclick="App.speak('${q.speakTxt.replace(/'/g, "\\'")}', 0.95)">🔊 Nghe chuẩn</button>
-              <button class="btn btn-sm btn-outline" type="button" onclick="App.speak('${q.speakTxt.replace(/'/g, "\\'")}', 0.68)">🐢 Nghe chậm</button>
+              <button class="btn btn-sm btn-soft" type="button" onclick="App.speak('${escAttrJs(q.speakTxt)}', 0.95)">🔊 Nghe chuẩn</button>
+              <button class="btn btn-sm btn-outline" type="button" onclick="App.speak('${escAttrJs(q.speakTxt)}', 0.68)">🐢 Nghe chậm</button>
             </div>
           ` : ''}
         </div>
@@ -23431,17 +23371,74 @@ const ChemApp = {
   /* ---------- TAB 2: INTERACTIVE 118-ELEMENT PERIODIC TABLE ---------- */
   renderPeriodicTable(box) {
     App.enterHandler = null;
+    box.innerHTML = `
+      <div id="chem-pt-spotlight"></div>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+          <b style="font-size:0.96rem;color:var(--chem)">🧱 Bảng Tuần Hoàn 118 Nguyên Tố (Bấm ô bất kỳ để xem &amp; nghe phát âm)</b>
+          <input id="chem-pt-search" type="search" class="search-input" style="padding:6px 11px;font-size:0.85rem" placeholder="🔍 Tìm Z, ký hiệu, tên Anh/Việt..." value="${escHtml(this.ptSearch)}" oninput="ChemApp.ptSearch=this.value;ChemApp.renderPeriodicGridOnly()">
+        </div>
+        <div id="chem-pt-cats" class="chip-group" style="margin:0 0 8px"></div>
+        <div id="chem-pt-grid-wrap" class="ptable-scroll"></div>
+      </div>
+    `;
+    this.renderPeriodicSpotlight();
+    this.renderPeriodicGridOnly();
+  },
+
+  renderPeriodicSpotlight() {
+    const sp = $('chem-pt-spotlight');
+    if (!sp) return;
     const selEl = CHEM_DATA.elements.find((e) => e.z === this.selectedZ) || CHEM_DATA.elements[0];
     const selMeta = CHEM_DATA.catMeta[selEl.cat] || { label: selEl.cat, bg: '#e0f2fe', bd: '#7dd3fc', tx: '#0369a1' };
-    const kw = this.ptSearch.trim().toLowerCase();
+    sp.innerHTML = `
+      <div class="card" style="border:2px solid var(--chem);padding:12px 14px">
+        <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+          <div style="width:82px;height:88px;border-radius:14px;background:${selMeta.bg};border:2px solid ${selMeta.bd};color:${selMeta.tx};padding:6px 8px;display:flex;flex-direction:column;justify-content:space-between;flex-shrink:0">
+            <div style="display:flex;justify-content:space-between;font-size:0.72rem;font-weight:900"><span>Z=${selEl.z}</span><span>${selEl.mass}</span></div>
+            <div style="text-align:center;font-family:'Nunito',sans-serif;font-size:1.9rem;font-weight:900;line-height:1">${selEl.sym}</div>
+            <div style="text-align:center;font-size:0.68rem;font-weight:800;overflow:hidden;text-overflow:ellipsis">${selEl.name}</div>
+          </div>
+          <div style="flex:1 1 300px">
+            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:3px">
+              <span class="badge badge-stage">${selMeta.label}</span>
+              <span class="ftag">Chu kỳ ${selEl.period} · Nhóm ${selEl.group}</span>
+              <span class="ftag">Cấu hình: <b>${escHtml(selEl.ec)}</b></span>
+              <span class="ftag">Hóa trị: <b style="font-family:Georgia,serif">${selEl.val}</b></span>
+            </div>
+            <h2 style="margin:2px 0;font-family:'Nunito',sans-serif;font-size:1.3rem">
+              ${selEl.z}. ${selEl.name} <span style="font-weight:600;color:var(--mu);font-size:0.92rem">${selEl.ipa} · (${selEl.vi})</span>
+            </h2>
+            <div style="font-size:0.84rem;color:var(--mu)">💡 <b>Ứng dụng:</b> ${escHtml(selEl.use)}</div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn btn-chem btn-sm" onclick="App.speak('${escAttrJs(selEl.name)}', 0.95)">🔊 Đọc chuẩn</button>
+            <button class="btn btn-outline btn-sm" onclick="App.speak('${escAttrJs(selEl.name)}', 0.65)">🐢 Đọc chậm</button>
+          </div>
+        </div>
+      </div>
+    `;
+  },
 
+  renderPeriodicGridOnly() {
+    const catsEl = $('chem-pt-cats');
+    const gridEl = $('chem-pt-grid-wrap');
+    if (!gridEl) return;
+    if (catsEl) {
+      catsEl.innerHTML = `
+        <button class="chip ${this.ptCatFilter === 'all' ? 'sel' : ''}" style="padding:4px 9px;font-size:0.78rem" onclick="ChemApp.ptCatFilter='all';ChemApp.renderPeriodicGridOnly()">Tất cả (118)</button>
+        ${Object.entries(CHEM_DATA.catMeta).map(([k, m]) => `
+          <button class="chip ${this.ptCatFilter === k ? 'sel' : ''}" style="padding:4px 9px;font-size:0.78rem" onclick="ChemApp.ptCatFilter='${k}';ChemApp.renderPeriodicGridOnly()">${m.label}</button>
+        `).join('')}
+      `;
+    }
+    const kw = this.ptSearch.trim().toLowerCase();
     const isMatch = (e) => {
       if (this.ptCatFilter !== 'all' && e.cat !== this.ptCatFilter) return false;
       if (!kw) return true;
       return String(e.z) === kw || [e.sym, e.name, e.vi].some((s) => s.toLowerCase().includes(kw));
     };
 
-    // Build 7x18 main grid
     const gridMap = {};
     CHEM_DATA.elements.forEach((e) => {
       if (typeof e.group === 'number') gridMap[`${e.period}_${e.group}`] = e;
@@ -23496,60 +23493,12 @@ const ChemApp = {
       `;
     };
 
-    box.innerHTML = `
-      <!-- Selected Element Spotlight Card -->
-      <div class="card" style="border:2px solid var(--chem)">
-        <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
-          <div style="width:96px;height:104px;border-radius:18px;background:${selMeta.bg};border:2.5px solid ${selMeta.bd};color:${selMeta.tx};padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between;flex-shrink:0">
-            <div style="display:flex;justify-content:space-between;font-size:0.78rem;font-weight:900"><span>Z = ${selEl.z}</span><span>${selEl.mass}</span></div>
-            <div style="text-align:center;font-family:'Nunito',sans-serif;font-size:2.2rem;font-weight:900;line-height:1">${selEl.sym}</div>
-            <div style="text-align:center;font-size:0.72rem;font-weight:800;overflow:hidden;text-overflow:ellipsis">${selEl.name}</div>
-          </div>
-          <div style="flex:1 1 320px">
-            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px">
-              <span class="badge badge-stage">${selMeta.label}</span>
-              <span class="ftag">Chu kỳ ${selEl.period} · Nhóm ${selEl.group}</span>
-              <span class="ftag">Cấu hình e: <b>${escHtml(selEl.ec)}</b></span>
-            </div>
-            <h2 style="margin:2px 0;font-family:'Nunito',sans-serif;font-size:1.55rem">
-              ${selEl.z}. ${selEl.name} <span style="font-weight:600;color:var(--mu);font-size:1rem">${selEl.ipa} · (${selEl.vi})</span>
-            </h2>
-            <div style="font-size:0.9rem;margin:4px 0">
-              <b>Nguyên tử khối:</b> ${selEl.mass} &nbsp;|&nbsp; <b>Hóa trị thường gặp:</b> <span style="font-family:Georgia,serif;font-weight:900">${selEl.val}</span>
-            </div>
-            <div style="font-size:0.88rem;color:var(--mu)">💡 <b>Ứng dụng &amp; Ghi nhớ:</b> ${escHtml(selEl.use)}</div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:7px">
-            <button class="btn btn-chem btn-sm" onclick="App.speak('${selEl.name}', 0.95)">🔊 Nghe phát âm chuẩn</button>
-            <button class="btn btn-outline btn-sm" onclick="App.speak('${selEl.name}', 0.65)">🐢 Nghe đọc chậm</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px">
-          <div>
-            <h3 style="margin:0">🧱 Bảng Tuần Hoàn Đầy Đủ 118 Nguyên Tố Hóa Học (IUPAC)</h3>
-            <p style="margin:2px 0 0;font-size:0.83rem;color:var(--mu)">Bấm vào bất kỳ ô nguyên tố nào để xem thông tin chi tiết và nghe cách đọc chuẩn GDPT 2018.</p>
-          </div>
-          <input type="search" class="search-input" placeholder="🔍 Tìm Z, ký hiệu, tên Anh/Việt..." value="${escHtml(this.ptSearch)}" oninput="ChemApp.ptSearch=this.value;ChemApp.render()">
-        </div>
-
-        <div class="chip-group" style="margin-top:4px">
-          <button class="chip ${this.ptCatFilter === 'all' ? 'sel' : ''}" onclick="ChemApp.ptCatFilter='all';ChemApp.render()">Tất cả (118)</button>
-          ${Object.entries(CHEM_DATA.catMeta).map(([k, m]) => `
-            <button class="chip ${this.ptCatFilter === k ? 'sel' : ''}" onclick="ChemApp.ptCatFilter='${k}';ChemApp.render()">${m.label}</button>
-          `).join('')}
-        </div>
-
-        <div class="ptable-scroll">
-          <div class="ptable-grid">
-            ${mainCellsHtml}
-            <div style="grid-column:1 / -1;height:8px"></div>
-            ${renderSeriesRow('La', '57–71 Lanthanide')}
-            ${renderSeriesRow('Ac', '89–103 Actinide')}
-          </div>
-        </div>
+    gridEl.innerHTML = `
+      <div class="ptable-grid">
+        ${mainCellsHtml}
+        <div style="grid-column:1 / -1;height:8px"></div>
+        ${renderSeriesRow('La', '57–71 Lanthanide')}
+        ${renderSeriesRow('Ac', '89–103 Actinide')}
       </div>
     `;
   },
@@ -23558,9 +23507,8 @@ const ChemApp = {
     this.selectedZ = z;
     const el = CHEM_DATA.elements.find((x) => x.z === z);
     if (el) App.speak(el.name, 0.95);
-    const y = window.scrollY;
-    this.render();
-    window.scrollTo(0, Math.min(y, 180));
+    this.renderPeriodicSpotlight();
+    this.renderPeriodicGridOnly();
   },
 
   /* ---------- TAB 3: SOLUBILITY TABLE & METAL REACTIVITY SERIES ---------- */
@@ -23666,6 +23614,7 @@ const ChemApp = {
           }
         } else if (tok[4]) {
           const n = parseInt(tok[4], 10);
+          if (!n || n <= 0) return null;
           if (lastSym) {
             stack[stack.length - 1][lastSym] += (n - 1);
             lastSym = null;
@@ -23677,7 +23626,7 @@ const ChemApp = {
           } else return null;
         }
       }
-      if (stack.length !== 1) return null;
+      if (idx !== seg.length || stack.length !== 1) return null;
       for (const k in stack[0]) totalCounts[k] = (totalCounts[k] || 0) + stack[0][k] * mult;
       return true;
     };
@@ -23687,6 +23636,7 @@ const ChemApp = {
       if (!p) continue;
       const mLead = p.match(/^(\d+)(.+)$/);
       const coeff = mLead ? parseInt(mLead[1], 10) : 1;
+      if (!coeff || coeff <= 0) return null;
       const body = mLead ? mLead[2] : p;
       if (!parseSegment(body, coeff)) return null;
     }
@@ -23823,7 +23773,7 @@ const ChemApp = {
               <td>${e.vi}</td>
               <td><b style="font-family:Georgia,serif">${e.val}</b></td>
               <td>${e.mass}</td>
-              <td><button class="btn btn-sm btn-soft" onclick="App.speak('${e.name}')">🔊</button></td>
+              <td><button class="btn btn-sm btn-soft" onclick="App.speak('${escAttrJs(e.name)}')">🔊</button></td>
             </tr>`).join('')}
           </tbody>
         </table>
@@ -23841,7 +23791,7 @@ const ChemApp = {
               <td>${g.vi}</td>
               <td><b style="font-family:Georgia,serif">${g.val}</b></td>
               <td>${g.mass}</td>
-              <td><button class="btn btn-sm btn-soft" onclick="App.speak('${g.name}')">🔊</button></td>
+              <td><button class="btn btn-sm btn-soft" onclick="App.speak('${escAttrJs(g.name)}')">🔊</button></td>
             </tr>`).join('')}
           </tbody>
         </table>
@@ -23857,7 +23807,7 @@ const ChemApp = {
               <td><b>${c.name}</b></td>
               <td><span class="ftag">${c.type}</span></td>
               <td style="color:var(--mu)">${c.note}</td>
-              <td><button class="btn btn-sm btn-soft" onclick="App.speak('${c.name.replace(/'/g, "\\'")}')">🔊</button></td>
+              <td><button class="btn btn-sm btn-soft" onclick="App.speak('${escAttrJs(c.name)}')">🔊</button></td>
             </tr>`).join('')}
           </tbody>
         </table>
@@ -23990,7 +23940,7 @@ const EngApp = {
 
   updateSlowBtn() {
     const b = $('eng-slow-btn');
-    if (b) b.textContent = this.slowAudio ? '🐢 Đọc chậm: BẬT' : '🐇 Đọc chuẩn: BẬT';
+    if (b) b.textContent = this.slowAudio ? '🐢 Đọc chậm' : '🐇 Đọc chuẩn';
   },
 
   speakEn(text, customRate = null) {
@@ -24137,26 +24087,9 @@ const EngApp = {
   },
 
   /* ---------- MAIN RENDER DISPATCHER ---------- */
-  renderGradeStrip() {
-    const strip = $('eng-grade-strip');
-    const pill = $('eng-grade-pill');
-    const book = this.books[this.curGrade];
-    if (pill && book) pill.textContent = `Lớp ${this.curGrade} (${book.level})`;
-    if (!strip) return;
-    strip.innerHTML = `
-      <div style="background:var(--sf);border:1px solid var(--ln);border-radius:15px;padding:10px 13px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <b style="font-size:0.83rem;color:var(--eng)">📚 Chọn Lớp (1–12):</b>
-        <div style="display:flex;gap:5px;flex-wrap:wrap">
-          ${['1','2','3','4','5','6','7','8','9','10','11','12'].map((g) => `
-            <button class="chip ${this.curGrade === g ? 'sel' : ''}" style="padding:5px 10px;font-size:0.81rem" onclick="EngApp.selectGrade('${g}')">Lớp ${g}</button>
-          `).join('')}
-        </div>
-      </div>
-    `;
-  },
+  renderGradeStrip() {},
 
   render() {
-    this.renderGradeStrip();
     this.updateSlowBtn();
     document.querySelectorAll('[data-eng-tab]').forEach((b) => {
       b.classList.toggle('active', b.getAttribute('data-eng-tab') === this.tab);
@@ -24226,27 +24159,18 @@ const EngApp = {
 
     if (this.curUnitIdx === null) {
       box.innerHTML = `
+        <div class="compact-toolbar">
+          <div>
+            <b style="color:var(--eng);font-size:0.98rem">📘 ${escHtml(book.book)}</b>
+            <span class="ftag" style="margin-left:6px">${book.units.length} Units</span>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn btn-sm btn-eng" onclick="EngApp.startGradeExam('${this.curGrade}','hk1')">⚡ Đề HK1</button>
+            <button class="btn btn-sm btn-eng" onclick="EngApp.startGradeExam('${this.curGrade}','hk2')">⚡ Đề HK2</button>
+            <button class="btn btn-sm btn-outline" onclick="EngApp.startGradeExam('${this.curGrade}','all')">🏆 Đề Năm</button>
+          </div>
+        </div>
         <div class="card">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:16px">
-            <div>
-              <span class="badge badge-stage">${escHtml(book.level)} · ${book.units.length} Units chính thức</span>
-              <h2 style="margin:6px 0 3px;font-family:'Nunito',sans-serif;color:var(--eng)">📘 ${escHtml(book.book)} (Kết Nối Tri Thức)</h2>
-              <p style="margin:0;color:var(--mu);font-size:0.89rem">${escHtml(book.desc)}</p>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button class="btn btn-sm btn-eng" onclick="EngApp.startGradeExam('${this.curGrade}','hk1')">⚡ Đề Ôn Học Kỳ 1</button>
-              <button class="btn btn-sm btn-eng" onclick="EngApp.startGradeExam('${this.curGrade}','hk2')">⚡ Đề Ôn Học Kỳ 2</button>
-              <button class="btn btn-sm btn-outline" onclick="EngApp.startGradeExam('${this.curGrade}','all')">🏆 Đề Tổng Hợp Năm</button>
-            </div>
-          </div>
-
-          <!-- 4-Skill Quick Shortcuts Banner for Selected Grade -->
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px;margin-bottom:18px">
-            <button class="qa-btn" onclick="EngApp.switchTab('listening')"><span>🎧 Phòng Luyện Nghe Lớp ${this.curGrade}</span><span>❯</span></button>
-            <button class="qa-btn" onclick="EngApp.switchTab('speaking')"><span>🎙️ Luyện Nói &amp; Chấm Phát Âm Lớp ${this.curGrade}</span><span>❯</span></button>
-            <button class="qa-btn" onclick="EngApp.switchTab('reading')"><span>📖 Đọc Điền Từ &amp; Đọc Hiểu Lớp ${this.curGrade}</span><span>❯</span></button>
-            <button class="qa-btn" onclick="EngApp.switchTab('writing')"><span>✍️ Luyện Mặt Chữ &amp; Xếp Câu Lớp ${this.curGrade}</span><span>❯</span></button>
-          </div>
 
           <div class="unit-grid">
             ${book.units.map((u, idx) => {
@@ -24413,8 +24337,8 @@ const EngApp = {
                   <td><b>${escHtml(v.vi)}</b></td>
                   <td style="font-size:0.83rem"><div>${escHtml(v.ex)}</div><div style="color:var(--mu)">${escHtml(v.exVi)}</div></td>
                   <td style="white-space:nowrap">
-                    <button class="speak-btn" onclick="App.speak('${v.w.replace(/'/g, "\\'")}', 0.95)" title="Nghe chuẩn">🔊</button>
-                    <button class="speak-btn" onclick="App.speak('${v.w.replace(/'/g, "\\'")}', 0.68)" title="Nghe chậm">🐢</button>
+                    <button class="speak-btn" onclick="App.speak('${escAttrJs(v.w)}', 0.95)" title="Nghe chuẩn">🔊</button>
+                    <button class="speak-btn" onclick="App.speak('${escAttrJs(v.w)}', 0.68)" title="Nghe chậm">🐢</button>
                   </td>
                 </tr>
               `).join('')}
@@ -24624,7 +24548,7 @@ const EngApp = {
                     <div class="example-en">${idx + 1}. ${escHtml(ln.en)}</div>
                     <div class="example-vi">🇻🇳 ${escHtml(ln.vi)}</div>
                   </div>
-                  <button class="speak-btn" onclick="EngApp.speakEn('${ln.en.replace(/'/g, "\\'")}')">🔊 Câu ${idx + 1}</button>
+                  <button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(ln.en)}')">🔊 Câu ${idx + 1}</button>
                 </div>
               `).join('')}
             </div>
@@ -24679,47 +24603,189 @@ const EngApp = {
     }];
   },
 
+  liveTranscript: '',
+  finalTranscriptBuf: '',
+
   cleanWordsForSpeechEval(str) {
-    const numMap = { '0':'zero','1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine','10':'ten','11':'eleven','12':'twelve','14':'fourteen','15':'fifteen','20':'twenty','80':'eighty' };
-    return String(str)
+    const numMap = {
+      '0':'zero','1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine',
+      '10':'ten','11':'eleven','12':'twelve','13':'thirteen','14':'fourteen','15':'fifteen','16':'sixteen','17':'seventeen',
+      '18':'eighteen','19':'nineteen','20':'twenty','30':'thirty','40':'forty','50':'fifty','60':'sixty','70':'seventy',
+      '80':'eighty','90':'ninety','100':'hundred',
+      '1st':'first','2nd':'second','3rd':'third','4th':'fourth','5th':'fifth','6th':'sixth','7th':'seventh','8th':'eighth',
+      '9th':'ninth','10th':'tenth','11th':'eleventh','12th':'twelfth'
+    };
+    return String(str || '')
       .toLowerCase()
-      .replace(/['’]/g, "'")
+      .replace(/[’‘`]/g, "'")
       .replace(/\bi'm\b/g, 'i am')
+      .replace(/\byou're\b/g, 'you are')
+      .replace(/\bwe're\b/g, 'we are')
+      .replace(/\bthey're\b/g, 'they are')
+      .replace(/\bhe's\b/g, 'he is')
+      .replace(/\bshe's\b/g, 'she is')
+      .replace(/\bit's\b/g, 'it is')
+      .replace(/\bthat's\b/g, 'that is')
+      .replace(/\bthere's\b/g, 'there is')
+      .replace(/\bwhat's\b/g, 'what is')
+      .replace(/\bwhere's\b/g, 'where is')
+      .replace(/\bwho's\b/g, 'who is')
+      .replace(/\blet's\b/g, 'let us')
       .replace(/\bdon't\b/g, 'do not')
       .replace(/\bdoesn't\b/g, 'does not')
       .replace(/\bdidn't\b/g, 'did not')
       .replace(/\bcan't\b/g, 'cannot')
       .replace(/\bwon't\b/g, 'will not')
+      .replace(/\bisn't\b/g, 'is not')
+      .replace(/\baren't\b/g, 'are not')
+      .replace(/\bwasn't\b/g, 'was not')
+      .replace(/\bweren't\b/g, 'were not')
+      .replace(/\bhaven't\b/g, 'have not')
+      .replace(/\bhasn't\b/g, 'has not')
+      .replace(/\bhadn't\b/g, 'had not')
+      .replace(/\bwouldn't\b/g, 'would not')
+      .replace(/\bcouldn't\b/g, 'could not')
+      .replace(/\bshouldn't\b/g, 'should not')
+      .replace(/\bmustn't\b/g, 'must not')
+      .replace(/\bi've\b/g, 'i have')
+      .replace(/\bwe've\b/g, 'we have')
+      .replace(/\byou've\b/g, 'you have')
+      .replace(/\bthey've\b/g, 'they have')
+      .replace(/\bi'll\b/g, 'i will')
+      .replace(/\bwe'll\b/g, 'we will')
+      .replace(/\byou'll\b/g, 'you will')
+      .replace(/\bhe'll\b/g, 'he will')
+      .replace(/\bshe'll\b/g, 'she will')
+      .replace(/\bthey'll\b/g, 'they will')
+      .replace(/\bi'd\b/g, 'i would')
+      .replace(/\bwe'd\b/g, 'we would')
       .replace(/[^a-z0-9\s]/g, ' ')
       .split(/\s+/)
       .filter(Boolean)
       .map((w) => numMap[w] || w);
   },
 
-  evaluatePronunciation(targetStr, spokenStr) {
+  levenshteinDist(a, b) {
+    const m = a.length, n = b.length;
+    const dp = Array.from({ length: m + 1 }, (_, i) => [i]);
+    for (let j = 0; j <= n; j++) dp[0][j] = j;
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= n; j++) {
+        dp[i][j] = a[i - 1] === b[j - 1]
+          ? dp[i - 1][j - 1]
+          : 1 + Math.min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1]);
+      }
+    }
+    return dp[m][n];
+  },
+
+  isSpeechWordMatch(targetWord, spokenWord) {
+    if (!targetWord || !spokenWord) return false;
+    if (targetWord === spokenWord) return true;
+    const homophones = {
+      to: ['too', 'two'], too: ['to', 'two'], two: ['to', 'too'],
+      for: ['four'], four: ['for'],
+      there: ['their'], their: ['there'],
+      hour: ['our'], our: ['hour'],
+      one: ['won'], won: ['one'],
+      no: ['know'], know: ['no'],
+      right: ['write'], write: ['right'],
+      see: ['sea'], sea: ['see'],
+      hear: ['here'], here: ['hear'],
+      sun: ['son'], son: ['sun'],
+      by: ['buy', 'bye'], buy: ['by', 'bye'], bye: ['by', 'buy'],
+      we: ['wee'], wee: ['we'],
+      wear: ['where'], where: ['wear'],
+      ate: ['eight'], eight: ['ate'],
+      new: ['knew'], knew: ['new'],
+      wood: ['would'], would: ['wood'],
+      week: ['weak'], weak: ['week'],
+      read: ['red'], red: ['read'],
+      blue: ['blew'], blew: ['blue'],
+      meet: ['meat'], meat: ['meet'],
+      peace: ['piece'], piece: ['peace'],
+      wait: ['weight'], weight: ['wait'],
+      weather: ['whether'], whether: ['weather'],
+      plain: ['plane'], plane: ['plain'],
+      whole: ['hole'], hole: ['whole'],
+      night: ['knight'], knight: ['night'],
+      through: ['threw'], threw: ['through'],
+      hi: ['high'], high: ['hi']
+    };
+    if (homophones[targetWord] && homophones[targetWord].includes(spokenWord)) return true;
+    // Khóa khớp chính xác 100% cho từ ngắn (<= 4 ký tự) để KHÔNG BAO GIỜ nhảy nhầm "we" -> "which"!
+    if (targetWord.length <= 4 || spokenWord.length <= 4) return false;
+    if (Math.abs(targetWord.length - spokenWord.length) > 2) return false;
+    const maxDist = targetWord.length >= 7 ? 2 : 1;
+    return targetWord[0] === spokenWord[0] && this.levenshteinDist(targetWord, spokenWord) <= maxDist;
+  },
+
+  scorePronunciationCandidate(targetStr, spokenStr) {
     const rawTargetTokens = String(targetStr).trim().split(/\s+/);
-    const spokenNorm = this.cleanWordsForSpeechEval(spokenStr);
-    const spokenBag = [...spokenNorm];
+    const targetUnits = [];
+    rawTargetTokens.forEach((tok, tokIdx) => {
+      const cleanToks = this.cleanWordsForSpeechEval(tok);
+      cleanToks.forEach((w) => targetUnits.push({ tokIdx, w }));
+    });
+    const spokenWords = this.cleanWordsForSpeechEval(spokenStr);
+    const m = targetUnits.length, n = spokenWords.length;
+
+    // Thuật toán LCS (Longest Common Subsequence) so khớp đúng trật tự từ
+    const dp = Array.from({ length: m + 1 }, () => new Int32Array(n + 1));
+    for (let i = m - 1; i >= 0; i--) {
+      for (let j = n - 1; j >= 0; j--) {
+        if (this.isSpeechWordMatch(targetUnits[i].w, spokenWords[j])) {
+          dp[i][j] = 1 + dp[i + 1][j + 1];
+        } else {
+          dp[i][j] = dp[i + 1][j] >= dp[i][j + 1] ? dp[i + 1][j] : dp[i][j + 1];
+        }
+      }
+    }
+
+    const matchedUnit = new Array(m).fill(false);
+    let i = 0, j = 0;
+    while (i < m && j < n) {
+      if (this.isSpeechWordMatch(targetUnits[i].w, spokenWords[j]) && dp[i][j] === 1 + dp[i + 1][j + 1]) {
+        matchedUnit[i] = true;
+        i++; j++;
+      } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+        i++;
+      } else {
+        j++;
+      }
+    }
+
+    const perTok = {};
+    targetUnits.forEach((u, ui) => {
+      if (!perTok[u.tokIdx]) perTok[u.tokIdx] = [];
+      perTok[u.tokIdx].push(matchedUnit[ui]);
+    });
 
     let matchedCount = 0;
-    const wordDiffs = rawTargetTokens.map((tok) => {
-      const cleanToks = this.cleanWordsForSpeechEval(tok);
-      if (!cleanToks.length) return { raw: tok, ok: true };
-      const allFound = cleanToks.every((ct) => {
-        const idx = spokenBag.findIndex((sw) => sw === ct || (ct.length >= 5 && (sw.startsWith(ct.slice(0, -1)) || ct.startsWith(sw.slice(0, -1)))));
-        if (idx !== -1) { spokenBag.splice(idx, 1); return true; }
-        return false;
-      });
-      if (allFound) matchedCount++;
-      return { raw: tok, clean: tok.replace(/[^A-Za-z'-]/g, ''), ok: allFound };
+    const wordDiffs = rawTargetTokens.map((tok, tokIdx) => {
+      const arr = perTok[tokIdx];
+      const ok = !arr || arr.every(Boolean);
+      if (ok) matchedCount++;
+      return { raw: tok, clean: tok.replace(/[^A-Za-z0-9'-]/g, ''), ok };
     });
 
     const pct = rawTargetTokens.length ? Math.round((matchedCount / rawTargetTokens.length) * 100) : 0;
-    this.lastSpokenResult = { transcript: spokenStr, pct, wordDiffs, targetText: targetStr };
-    if (pct >= 70) {
+    return { transcript: spokenStr, pct, matchedCount, wordDiffs, targetText: targetStr };
+  },
+
+  evaluatePronunciation(targetStr, spokenCandidates) {
+    const cands = Array.isArray(spokenCandidates) ? spokenCandidates.filter(Boolean) : [String(spokenCandidates || '')];
+    if (!cands.length) return;
+    let best = null;
+    cands.forEach((txt) => {
+      const scored = this.scorePronunciationCandidate(targetStr, txt);
+      if (!best || scored.matchedCount > best.matchedCount) best = scored;
+    });
+    this.lastSpokenResult = best;
+    if (best.pct >= 70) {
       App.recordResult(true, 15);
       App.playSound('correct');
-      App.toast(`🎉 Phát âm đạt ${pct}%! Tuyệt vời (+15 XP)!`);
+      App.toast(`🎉 Phát âm đạt ${best.pct}%! Tuyệt vời (+15 XP)!`);
     } else {
       App.playSound('click');
     }
@@ -24728,8 +24794,15 @@ const EngApp = {
 
   toggleMicRecording() {
     if (this.isRecording) {
+      const items = this.getSpeakingItemsForCurrentMode();
+      const cur = items[this.speakIdx] || items[0];
+      const combined = (this.finalTranscriptBuf + ' ' + this.liveTranscript).trim();
       this.stopAllAudioAndMic();
-      this.render();
+      if (cur && combined) {
+        this.evaluatePronunciation(cur.target, [combined]);
+      } else {
+        this.render();
+      }
       return;
     }
 
@@ -24739,7 +24812,6 @@ const EngApp = {
 
     const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
 
-    // Also try starting MediaRecorder so student can play back their own voice!
     if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
       navigator.mediaDevices.getUserMedia({ audio: true }).then((stream) => {
         try {
@@ -24761,7 +24833,7 @@ const EngApp = {
     }
 
     if (!SpeechRec) {
-      App.toast('Trình duyệt này không hỗ trợ chấm điểm AI trực tiếp. Bạn vẫn có thể thu âm nghe lại giọng hoặc mở bằng Google Chrome / Microsoft Edge!');
+      App.toast('Trình duyệt này không hỗ trợ chấm điểm AI trực tiếp. Hãy mở bằng Google Chrome hoặc Microsoft Edge!');
       return;
     }
 
@@ -24770,20 +24842,50 @@ const EngApp = {
       const rec = new SpeechRec();
       this.recognition = rec;
       rec.lang = 'en-US';
-      rec.interimResults = false;
-      rec.maxAlternatives = 2;
+      const isPassage = this.speakMode === 'passage';
+      rec.continuous = isPassage;
+      rec.interimResults = true;
+      rec.maxAlternatives = 3;
+      this.liveTranscript = '';
+      this.finalTranscriptBuf = '';
       this.isRecording = true;
       this.render();
 
       rec.onresult = (event) => {
-        const transcript = event.results[0][0].transcript || '';
-        this.isRecording = false;
-        if (this.mediaRecorder && this.mediaRecorder.state === 'recording') {
-          try { this.mediaRecorder.stop(); } catch (e) {}
+        let interim = '';
+        let finalStr = '';
+        const altCands = [];
+        for (let r = 0; r < event.results.length; r++) {
+          const resObj = event.results[r];
+          if (resObj.isFinal) {
+            finalStr += resObj[0].transcript + ' ';
+            if (!isPassage) {
+              for (let a = 0; a < resObj.length; a++) {
+                if (resObj[a]?.transcript) altCands.push(resObj[a].transcript.trim());
+              }
+            }
+          } else {
+            interim += resObj[0].transcript + ' ';
+          }
         }
-        this.evaluatePronunciation(cur.target, transcript);
+        this.finalTranscriptBuf = finalStr.trim();
+        this.liveTranscript = interim.trim();
+        const liveEl = $('spk-live-preview');
+        if (liveEl) {
+          const preview = (this.finalTranscriptBuf + ' ' + this.liveTranscript).trim();
+          liveEl.textContent = preview ? `👂 Đang nghe: "${preview}"` : '👂 Đang lắng nghe giọng đọc của em...';
+        }
+        if (!isPassage && finalStr.trim()) {
+          this.isRecording = false;
+          if (this.mediaRecorder && this.mediaRecorder.state === 'recording') {
+            try { this.mediaRecorder.stop(); } catch (e) {}
+          }
+          this.evaluatePronunciation(cur.target, altCands.length ? altCands : [finalStr.trim()]);
+        }
       };
+
       rec.onerror = (ev) => {
+        if (ev.error === 'aborted') return;
         this.isRecording = false;
         if (this.mediaRecorder && this.mediaRecorder.state === 'recording') {
           try { this.mediaRecorder.stop(); } catch (e) {}
@@ -24794,13 +24896,16 @@ const EngApp = {
         App.toast(msg);
         this.render();
       };
+
       rec.onend = () => {
         if (this.isRecording) {
+          const combined = (this.finalTranscriptBuf + ' ' + this.liveTranscript).trim();
           this.isRecording = false;
           if (this.mediaRecorder && this.mediaRecorder.state === 'recording') {
             try { this.mediaRecorder.stop(); } catch (e) {}
           }
-          this.render();
+          if (combined) this.evaluatePronunciation(cur.target, [combined]);
+          else this.render();
         }
       };
       rec.start();
@@ -24818,96 +24923,76 @@ const EngApp = {
 
   renderSpeakingTab(box) {
     const book = this.books[this.curGrade];
-    const spkMeta = ENG_GRADE_SPEAKING[this.curGrade] || ENG_GRADE_SPEAKING['8'];
     const items = this.getSpeakingItemsForCurrentMode();
     if (this.speakIdx >= items.length) this.speakIdx = 0;
     const cur = items[this.speakIdx] || items[0];
     const res = (this.lastSpokenResult && this.lastSpokenResult.targetText === cur?.target) ? this.lastSpokenResult : null;
 
     box.innerHTML = `
-      <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-          <div>
-            <span class="badge badge-stage">🎙️ Kỹ Năng NÓI &amp; ĐỌC THÀNH TIẾNG (Speaking AI) · Lớp ${this.curGrade}</span>
-            <h2 style="margin:6px 0 3px;font-family:'Nunito',sans-serif;color:var(--eng)">Phòng Luyện Đọc Phát Âm &amp; Phản Xạ Nói Tiếng Anh</h2>
-            <p style="margin:0;color:var(--mu);font-size:0.87rem">🎯 Trọng tâm Lớp ${this.curGrade}: ${escHtml(spkMeta.focus)}</p>
-          </div>
-          <div class="chip-group" style="margin:0">
-            <button class="chip ${this.speakMode === 'word' ? 'sel' : ''}" onclick="EngApp.stopAllAudioAndMic();EngApp.speakMode='word';EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">🔤 1. Đọc Từ Vựng SGK</button>
-            <button class="chip ${this.speakMode === 'sentence' ? 'sel' : ''}" onclick="EngApp.stopAllAudioAndMic();EngApp.speakMode='sentence';EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">💬 2. Nói Mẫu Câu Giao Tiếp</button>
-            <button class="chip ${this.speakMode === 'passage' ? 'sel' : ''}" onclick="EngApp.stopAllAudioAndMic();EngApp.speakMode='passage';EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">📖 3. Đọc Đoạn Văn Thành Tiếng</button>
-          </div>
+      <div class="compact-toolbar">
+        <div class="chip-group" style="margin:0">
+          <button class="chip ${this.speakMode === 'word' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.81rem" onclick="EngApp.stopAllAudioAndMic();EngApp.speakMode='word';EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">🔤 Từ Vựng</button>
+          <button class="chip ${this.speakMode === 'sentence' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.81rem" onclick="EngApp.stopAllAudioAndMic();EngApp.speakMode='sentence';EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">💬 Mẫu Câu</button>
+          <button class="chip ${this.speakMode === 'passage' ? 'sel' : ''}" style="padding:5px 10px;font-size:0.81rem" onclick="EngApp.stopAllAudioAndMic();EngApp.speakMode='passage';EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">📖 Đoạn Văn</button>
         </div>
-
-        ${this.speakMode === 'word' && book ? `
-          <div style="margin-bottom:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-            <b style="font-size:0.86rem">📘 Chọn Unit Lớp ${this.curGrade}:</b>
-            <select class="select-input" onchange="EngApp.speakUnitIdx=parseInt(this.value,10);EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">
-              ${book.units.map((u, idx) => `<option value="${idx}" ${idx === this.speakUnitIdx ? 'selected' : ''}>Unit ${u.u}: ${escHtml(u.title)} (${u.richVocab.length} từ)</option>`).join('')}
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          ${this.speakMode === 'word' && book ? `
+            <select class="select-input" style="padding:5px 9px;font-size:0.81rem" onchange="EngApp.speakUnitIdx=parseInt(this.value,10);EngApp.speakIdx=0;EngApp.lastSpokenResult=null;EngApp.render()">
+              ${book.units.map((u, idx) => `<option value="${idx}" ${idx === this.speakUnitIdx ? 'selected' : ''}>Unit ${u.u}: ${escHtml(u.title)}</option>`).join('')}
             </select>
-          </div>
-        ` : ''}
+          ` : ''}
+          <span class="ftag">${this.speakIdx + 1}/${items.length}</span>
+          ${items.length > 1 ? `
+            <button class="btn btn-sm btn-outline" onclick="EngApp.stopAllAudioAndMic();EngApp.speakIdx=(EngApp.speakIdx-1+${items.length})%${items.length};EngApp.lastSpokenResult=null;EngApp.render()">⬅️</button>
+            <button class="btn btn-sm btn-outline" onclick="EngApp.stopAllAudioAndMic();EngApp.speakIdx=(EngApp.speakIdx+1)%${items.length};EngApp.lastSpokenResult=null;EngApp.render()">➡️</button>
+          ` : ''}
+        </div>
+      </div>
 
-        ${cur ? `
-          <div class="q-stage" style="padding:26px 20px">
-            <div style="display:flex;justify-content:space-between;width:100%;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px">
-              <span class="ftag">Mục ${this.speakIdx + 1} / ${items.length}</span>
-              ${items.length > 1 ? `
-                <div style="display:flex;gap:6px">
-                  <button class="btn btn-sm btn-outline" onclick="EngApp.stopAllAudioAndMic();EngApp.speakIdx=(EngApp.speakIdx-1+${items.length})%${items.length};EngApp.lastSpokenResult=null;EngApp.render()">⬅️ Trước</button>
-                  <button class="btn btn-sm btn-outline" onclick="EngApp.stopAllAudioAndMic();EngApp.speakIdx=(EngApp.speakIdx+1)%${items.length};EngApp.lastSpokenResult=null;EngApp.render()">Tiếp ➡️</button>
-                </div>
-              ` : ''}
-            </div>
-
-            ${cur.title ? `<div style="font-weight:900;color:var(--eng);font-size:1.05rem">${escHtml(cur.title)}</div>` : ''}
-            <div class="${this.speakMode === 'word' ? 'q-big' : 'q-med'}" style="max-width:780px;line-height:1.55">
+      ${cur ? `
+        <div class="card">
+          <div class="q-stage" style="padding:16px">
+            ${cur.title ? `<div style="font-weight:900;color:var(--eng);font-size:0.95rem">${escHtml(cur.title)}</div>` : ''}
+            <div class="${this.speakMode === 'word' ? 'q-big' : 'q-med'}" style="max-width:820px;line-height:1.5">
               ${escHtml(cur.display)}
             </div>
-            <div style="font-size:0.88rem;color:var(--eng);font-weight:700">${escHtml(cur.sub)}</div>
-            <div style="font-size:0.9rem;color:var(--mu)">🇻🇳 <b>Nghĩa:</b> ${escHtml(cur.vi)}</div>
-            ${cur.tip ? `<div style="font-size:0.82rem;background:var(--sf);padding:6px 12px;border-radius:999px;border:1px solid var(--ln)">💡 ${escHtml(cur.tip)}</div>` : ''}
+            <div style="font-size:0.84rem;color:var(--eng);font-weight:700">${escHtml(cur.sub)}</div>
+            <div style="font-size:0.86rem;color:var(--mu)">🇻🇳 ${escHtml(cur.vi)}</div>
 
-            <!-- Step 1 & Step 2 Controls -->
-            <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:12px">
-              <button class="btn btn-soft btn-sm" onclick="App.speak('${cur.target.replace(/'/g, "\\'")}', 0.95)">🔊 Bước 1: Nghe mẫu chuẩn</button>
-              <button class="btn btn-outline btn-sm" onclick="App.speak('${cur.target.replace(/'/g, "\\'")}', 0.68)">🐢 Nghe mẫu chậm</button>
-              ${this.recordedBlobUrl ? `<button class="btn btn-outline btn-sm" onclick="EngApp.playMyRecordedVoice()">▶️ Nghe lại giọng em vừa đọc</button>` : ''}
-            </div>
-
-            <div style="margin-top:10px">
-              <button type="button" class="mic-pulse-btn ${this.isRecording ? 'recording' : ''}" onclick="EngApp.toggleMicRecording()">
-                <span>${this.isRecording ? '⏹️ Đang nghe em đọc... (Bấm để dừng)' : '🎙️ Bước 2: Bấm vào đây & Đọc to tiếng Anh'}</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:6px">
+              <button class="btn btn-soft btn-sm" onclick="App.speak('${escAttrJs(cur.target)}', 0.95)">🔊 Nghe mẫu</button>
+              <button class="btn btn-outline btn-sm" onclick="App.speak('${escAttrJs(cur.target)}', 0.68)">🐢 Nghe chậm</button>
+              <button type="button" class="mic-pulse-btn ${this.isRecording ? 'recording' : ''}" style="padding:9px 18px;font-size:0.92rem" onclick="EngApp.toggleMicRecording()">
+                <span>${this.isRecording ? (this.speakMode === 'passage' ? '⏹️ Dừng & Chấm điểm' : '⏹️ Đang nghe... (Bấm dừng)') : '🎙️ Bấm & Đọc to'}</span>
               </button>
+              ${this.recordedBlobUrl ? `<button class="btn btn-outline btn-sm" onclick="EngApp.playMyRecordedVoice()">▶️ Nghe lại giọng em</button>` : ''}
             </div>
+
+            ${this.isRecording ? `<div id="spk-live-preview" class="spk-live-box">👂 Đang lắng nghe giọng đọc của em...${this.speakMode === 'passage' ? ' (Đọc xong đoạn văn hãy bấm nút Đỏ để chấm điểm)' : ''}</div>` : ''}
           </div>
 
           ${res ? `
-            <div class="feedback-box ${res.pct >= 75 ? 'ok' : (res.pct >= 45 ? 'warn' : 'no')}">
-              <div class="feedback-title" style="font-size:1.12rem">
+            <div class="feedback-box ${res.pct >= 75 ? 'ok' : (res.pct >= 45 ? 'warn' : 'no')}" style="margin-bottom:0">
+              <div class="feedback-title" style="font-size:1.05rem">
                 ${res.pct >= 85 ? '🌟🌟🌟 Xuất sắc!' : (res.pct >= 60 ? '🌟🌟 Khá tốt!' : '🌟 Cố gắng thêm chút nữa!')}
                 Điểm phát âm: <b>${res.pct}%</b>
               </div>
-              <div style="margin:6px 0;font-size:0.88rem;color:var(--mu)">
+              <div style="margin:4px 0;font-size:0.86rem;color:var(--mu)">
                 👂 Máy nhận diện giọng của em: "<i>${escHtml(res.transcript)}</i>"
               </div>
-              <div style="margin-top:8px">
-                <b style="font-size:0.86rem">🔍 Soi chi tiết từng từ (chữ <span style="color:var(--ok)">Xanh = Đọc chuẩn</span> · chữ <span style="color:var(--no)">Đỏ = Bấm vào để nghe lại từ đó</span>):</b>
-                <div style="margin-top:6px;line-height:1.9">
+              <div style="margin-top:6px">
+                <b style="font-size:0.84rem">🔍 Soi từng từ (<span style="color:var(--ok)">Xanh = Chuẩn</span> · <span style="color:var(--no)">Đỏ = Bấm nghe lại</span>):</b>
+                <div style="margin-top:5px;line-height:1.85">
                   ${res.wordDiffs.map((wd) => wd.ok
                     ? `<span class="spk-word-ok">✓ ${escHtml(wd.raw)}</span>`
-                    : `<button type="button" class="spk-word-miss" onclick="App.speak('${(wd.clean || wd.raw).replace(/'/g, "\\'")}', 0.68)" title="Bấm để nghe chậm từ này">🔊 ${escHtml(wd.raw)}</button>`
+                    : `<button type="button" class="spk-word-miss" onclick="App.speak('${escAttrJs(wd.clean || wd.raw)}', 0.68)" title="Bấm để nghe chậm từ này">🔊 ${escHtml(wd.raw)}</button>`
                   ).join(' ')}
                 </div>
               </div>
             </div>
-          ` : `
-            <div class="tip-box" style="margin:0">
-              💡 <b>Hướng dẫn cho học sinh:</b> Hãy bấm <b>🔊 Nghe mẫu chuẩn</b> trước 1–2 lần, sau đó bấm nút tròn <b>🎙️ Bấm vào đây &amp; Đọc to tiếng Anh</b> (nếu trình duyệt hỏi quyền Micro, em chọn <b>Cho phép / Allow</b> nhé).
-            </div>
-          `}
-        ` : ''}
-      </div>
+          ` : ''}
+        </div>
+      ` : ''}
     `;
   },
 
@@ -25093,17 +25178,12 @@ const EngApp = {
 
   renderWritingTab(box) {
     box.innerHTML = `
-      <div class="card" style="padding:14px 18px">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-          <div>
-            <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:1.25rem;color:var(--eng)">✍️ Kỹ Năng VIẾT &amp; TỪ VỰNG · Lớp ${this.curGrade}</h2>
-            <p style="margin:2px 0 0;font-size:0.84rem;color:var(--mu)">Rèn thuộc mặt chữ từ vựng 4 cấp độ, Thẻ lật 3D và Xếp từ thành câu đúng ngữ pháp.</p>
-          </div>
-          <div class="chip-group" style="margin:0">
-            <button class="chip ${this.writeSubTab === 'vocab' ? 'sel' : ''}" onclick="EngApp.writeSubTab='vocab';EngApp.render()">🔤 Phần A: Luyện Mặt Chữ 4 Cấp &amp; Flashcard</button>
-            <button class="chip ${this.writeSubTab === 'builder' ? 'sel' : ''}" onclick="EngApp.writeSubTab='builder';EngApp.render()">🧩 Phần B: Xếp Từ Thành Câu (${this.builderList.length} câu)</button>
-          </div>
+      <div class="compact-toolbar">
+        <div class="chip-group" style="margin:0">
+          <button class="chip ${this.writeSubTab === 'vocab' ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="EngApp.writeSubTab='vocab';EngApp.render()">🔤 Mặt Chữ 4 Cấp &amp; Flashcard</button>
+          <button class="chip ${this.writeSubTab === 'builder' ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="EngApp.writeSubTab='builder';EngApp.render()">🧩 Xếp Từ Thành Câu (${this.builderList.length})</button>
         </div>
+        <span class="ftag">✅ Đã thuộc: <b>${this.masteredWords.length}</b> từ</span>
       </div>
       <div id="eng-writing-arena"></div>
     `;
@@ -25148,8 +25228,8 @@ const EngApp = {
             </div>
             <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
               <button class="btn-secondary" onclick="EngApp.stepVocabCard(-1)">⬅️ Trước</button>
-              <button class="btn btn-eng btn-sm" onclick="EngApp.speakEn('${item.w.replace(/'/g, "\\'")}')">🔊 Nghe</button>
-              <button class="btn-success" onclick="EngApp.toggleMasterWord('${item.w.replace(/'/g, "\\'")}')">${isMastered ? '↩️ Bỏ lưu' : '✅ Đã nhớ'}</button>
+              <button class="btn btn-eng btn-sm" onclick="EngApp.speakEn('${escAttrJs(item.w)}')">🔊 Nghe</button>
+              <button class="btn-success" onclick="EngApp.toggleMasterWord('${escAttrJs(item.w)}')">${isMastered ? '↩️ Bỏ lưu' : '✅ Đã nhớ'}</button>
               <button class="btn-secondary" onclick="EngApp.stepVocabCard(1)">Tiếp ➡️</button>
             </div>
           </div>
@@ -25178,7 +25258,7 @@ const EngApp = {
           <div class="q-stage" style="min-height:95px">
             <div style="font-size:1.45rem;font-weight:900;color:var(--eng)">🇻🇳 "${escHtml(item.vi)}"</div>
             <div style="font-size:0.86rem;color:var(--mu)">${escHtml(item.pos)} · ${escHtml(item.ipa)}</div>
-            <button class="speak-btn" onclick="EngApp.speakEn('${item.w.replace(/'/g, "\\'")}')">🔊 Nghe gợi ý</button>
+            <button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(item.w)}')">🔊 Nghe gợi ý</button>
           </div>
           <div class="quiz-options" id="espell1_opts" style="max-width:600px;margin:0 auto">
             ${this.lvl1Choices.map((c, idx) => `<button class="opt-btn" style="text-align:center;font-size:1.05rem" onclick="EngApp.checkLvl1(${idx}, this)">${escHtml(c.text)}</button>`).join('')}
@@ -25219,7 +25299,7 @@ const EngApp = {
           <h3 style="margin:0 0 8px">🔤 Cấp 2: Bấm Từng Chữ Cái Ghép Thành Từ Đúng</h3>
           <div class="q-stage" style="min-height:90px">
             <div style="font-size:1.38rem;font-weight:900;color:var(--eng)">🇻🇳 "${escHtml(item.vi)}" (${escHtml(item.pos)})</div>
-            <button class="speak-btn" onclick="EngApp.speakEn('${item.w.replace(/'/g, "\\'")}')">🔊 Nghe phát âm</button>
+            <button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(item.w)}')">🔊 Nghe phát âm</button>
           </div>
           <div class="letter-slots">${slotsHtml}</div>
           <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:12px 0">${bankHtml}</div>
@@ -25243,7 +25323,7 @@ const EngApp = {
             ${this.vocabMode === 'spell3'
               ? `<div style="font-size:1.6rem;font-weight:900;letter-spacing:0.08em">${disp}</div>`
               : `<div style="font-size:0.9rem;color:var(--mu)"><i>"${escHtml(maskedEx)}"</i></div>`}
-            <button class="speak-btn" onclick="EngApp.speakEn('${item.w.replace(/'/g, "\\'")}')">🔊 Nghe đọc</button>
+            <button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(item.w)}')">🔊 Nghe đọc</button>
           </div>
           <input type="text" id="eng-type-spell-inp" class="spell-input" placeholder="Gõ từ tiếng Anh..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')EngApp.checkTypedWord()">
           <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px">
@@ -25270,65 +25350,65 @@ const EngApp = {
       `;
     }
 
-    const kw = this.vocabSearch.trim().toLowerCase();
-    const filteredWords = kw
-      ? deck.words.filter((w) => w.w.toLowerCase().includes(kw) || w.vi.toLowerCase().includes(kw))
-      : deck.words;
-
     arena.innerHTML = `
-      <div class="card" style="padding:14px 18px">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-            <b style="font-size:0.86rem">📚 Chọn bài từ vựng (Lớp ${this.curGrade}):</b>
-            <select class="select-input" onchange="EngApp.vocabUnitIdx=parseInt(this.value,10);EngApp.vocabCardIdx=0;EngApp._scramWord='';EngApp.matchTiles=[];EngApp.render()">
-              ${(book?.units || []).map((u, idx) => `<option value="${idx}" ${idx === this.vocabUnitIdx ? 'selected' : ''}>Unit ${u.u}: ${escHtml(u.title)} (${u.richVocab.length} từ)</option>`).join('')}
-              ${typeof STARTER_DECK !== 'undefined' ? `<option value="-1" ${this.vocabUnitIdx === -1 ? 'selected' : ''}>${escHtml(STARTER_DECK.name)}</option>` : ''}
-            </select>
-          </div>
-          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-            <span class="ftag">✅ Đã thuộc: <b>${this.masteredWords.length}</b> từ</span>
-            <input type="search" class="search-input" placeholder="🔍 Lọc từ Anh / Việt..." value="${escHtml(this.vocabSearch)}" oninput="EngApp.vocabSearch=this.value;EngApp.render()">
-          </div>
-        </div>
-
+      <div class="compact-toolbar">
+        <select class="select-input" style="padding:5px 9px;font-size:0.82rem" onchange="EngApp.vocabUnitIdx=parseInt(this.value,10);EngApp.vocabCardIdx=0;EngApp._scramWord='';EngApp.matchTiles=[];EngApp.render()">
+          ${(book?.units || []).map((u, idx) => `<option value="${idx}" ${idx === this.vocabUnitIdx ? 'selected' : ''}>Unit ${u.u}: ${escHtml(u.title)} (${u.richVocab.length} từ)</option>`).join('')}
+          ${typeof STARTER_DECK !== 'undefined' ? `<option value="-1" ${this.vocabUnitIdx === -1 ? 'selected' : ''}>${escHtml(STARTER_DECK.name)}</option>` : ''}
+        </select>
         <div class="chip-group" style="margin:0">
           ${[
-            ['spell1', '👀 Cấp 1: Chọn Mặt Chữ'],
-            ['spell2', '🔤 Cấp 2: Ghép Chữ Cái'],
-            ['spell3', '🧩 Cấp 3: Điền Chữ Khuyết'],
-            ['spell4', '⌨️ Cấp 4: Gõ & Soi Chữ'],
-            ['cards',  '🃏 Thẻ Lật 3D & Ghép Cặp']
-          ].map(([m, lbl]) => `<button class="chip ${this.vocabMode === m ? 'sel' : ''}" onclick="EngApp.vocabMode='${m}';EngApp._scramWord='';EngApp.render()">${lbl}</button>`).join('')}
+            ['spell1', '👀 Cấp 1'],
+            ['spell2', '🔤 Cấp 2'],
+            ['spell3', '🧩 Cấp 3'],
+            ['spell4', '⌨️ Cấp 4'],
+            ['cards',  '🃏 Thẻ 3D']
+          ].map(([m, lbl]) => `<button class="chip ${this.vocabMode === m ? 'sel' : ''}" style="padding:5px 9px;font-size:0.8rem" onclick="EngApp.vocabMode='${m}';EngApp._scramWord='';EngApp.render()">${lbl}</button>`).join('')}
         </div>
       </div>
 
       ${stageHtml}
 
       <div class="card">
-        <h3 style="margin:0 0 10px;font-size:0.98rem">📋 Danh sách từ vựng trong chủ đề đang chọn (${filteredWords.length} từ)</h3>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px">
-          ${filteredWords.map((w) => {
-            const m = this.masteredWords.includes(w.w);
-            const idxInDeck = deck.words.indexOf(w);
-            return `
-              <div class="section-box" style="margin:0;padding:12px;border-color:${m ? 'var(--ok)' : 'var(--ln)'}">
-                <div style="display:flex;justify-content:space-between;gap:6px">
-                  <b style="color:var(--eng)">${escHtml(w.w)}</b>
-                  <span style="font-size:0.75rem;color:var(--mu)">${escHtml(w.ipa)}</span>
-                </div>
-                <div style="margin:4px 0"><span class="pill-k" style="font-size:0.75rem">${escHtml(w.syllables)}</span></div>
-                <div style="font-weight:700;font-size:0.88rem;margin-bottom:8px">👉 ${escHtml(w.vi)}</div>
-                <div style="display:flex;gap:5px;flex-wrap:wrap">
-                  <button class="speak-btn" onclick="EngApp.speakEn('${w.w.replace(/'/g, "\\'")}')">🔊 Đọc</button>
-                  <button class="speak-btn" onclick="EngApp.vocabCardIdx=${idxInDeck >= 0 ? idxInDeck : 0};if(EngApp.vocabMode==='cards')EngApp.vocabMode='spell2';EngApp._scramWord='';EngApp.render();window.scrollTo({top:160,behavior:'smooth'})">✍️ Luyện</button>
-                  <button class="speak-btn" onclick="EngApp.toggleMasterWord('${w.w.replace(/'/g, "\\'")}')">${m ? '✅ Thuộc' : '📌 Lưu'}</button>
-                </div>
-              </div>
-            `;
-          }).join('')}
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+          <h3 style="margin:0;font-size:0.95rem" id="eng-vocab-list-title">📋 Danh sách từ vựng (${deck.words.length} từ)</h3>
+          <input id="eng-vocab-search" type="search" class="search-input" style="padding:6px 10px;font-size:0.84rem" placeholder="🔍 Lọc từ Anh / Việt..." value="${escHtml(this.vocabSearch)}" oninput="EngApp.vocabSearch=this.value;EngApp.renderVocabListOnly()">
         </div>
+        <div id="eng-vocab-list-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px"></div>
       </div>
     `;
+    this.renderVocabListOnly();
+  },
+
+  renderVocabListOnly() {
+    const grid = $('eng-vocab-list-grid');
+    if (!grid) return;
+    const deck = this.getActiveVocabDeck();
+    const kw = this.vocabSearch.trim().toLowerCase();
+    const filteredWords = kw
+      ? deck.words.filter((w) => w.w.toLowerCase().includes(kw) || w.vi.toLowerCase().includes(kw))
+      : deck.words;
+    const titleEl = $('eng-vocab-list-title');
+    if (titleEl) titleEl.textContent = `📋 Danh sách từ vựng (${filteredWords.length}/${deck.words.length} từ)`;
+    grid.innerHTML = filteredWords.map((w) => {
+      const m = this.masteredWords.includes(w.w);
+      const idxInDeck = deck.words.indexOf(w);
+      return `
+        <div class="section-box" style="margin:0;padding:11px;border-color:${m ? 'var(--ok)' : 'var(--ln)'}">
+          <div style="display:flex;justify-content:space-between;gap:6px">
+            <b style="color:var(--eng)">${escHtml(w.w)}</b>
+            <span style="font-size:0.74rem;color:var(--mu)">${escHtml(w.ipa)}</span>
+          </div>
+          <div style="margin:4px 0"><span class="pill-k" style="font-size:0.74rem">${escHtml(w.syllables)}</span></div>
+          <div style="font-weight:700;font-size:0.86rem;margin-bottom:7px">👉 ${escHtml(w.vi)}</div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap">
+            <button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(w.w)}')">🔊 Đọc</button>
+            <button class="speak-btn" onclick="EngApp.vocabCardIdx=${idxInDeck >= 0 ? idxInDeck : 0};if(EngApp.vocabMode==='cards')EngApp.vocabMode='spell2';EngApp._scramWord='';EngApp.render();window.scrollTo({top:100,behavior:'smooth'})">✍️ Luyện</button>
+            <button class="speak-btn" onclick="EngApp.toggleMasterWord('${escAttrJs(w.w)}')">${m ? '✅ Thuộc' : '📌 Lưu'}</button>
+          </div>
+        </div>
+      `;
+    }).join('') || `<div style="color:var(--mu);font-size:0.88rem">Không tìm thấy từ phù hợp.</div>`;
   },
 
   stepVocabCard(dir) {
@@ -25518,7 +25598,7 @@ const EngApp = {
           <button class="btn btn-eng btn-sm" onclick="EngApp.checkBuilder()">✔️ Kiểm tra câu</button>
           <button class="btn-secondary" onclick="EngApp.hintBuilderWord()">💡 Gợi ý 1 từ tiếp theo</button>
           <button class="btn-secondary" onclick="EngApp.loadBuilderItem(${this.builderIdx});EngApp.render()">↩️ Xếp lại</button>
-          <button class="btn-secondary" onclick="EngApp.speakEn('${item.words.join(' ').replace(/'/g, "\\'")}')">🔊 Nghe câu mẫu</button>
+          <button class="btn-secondary" onclick="EngApp.speakEn('${escAttrJs(item.words.join(' '))}')">🔊 Nghe câu mẫu</button>
         </div>
       </div>
     `;
@@ -25556,18 +25636,28 @@ const EngApp = {
   },
 
   /* ==================== TAB 6: GRAMMAR FOUNDATION & 57 IRREGULAR VERBS ==================== */
+  renderIrregularBody() {
+    const tbody = $('eng-irr-tbody');
+    if (!tbody) return;
+    const kw = this.irrSearch.trim().toLowerCase();
+    const verbs = ENG_IRREGULAR_50.filter((v) => !kw || [v.v1, v.v2, v.v3, v.vi].some((s) => s.toLowerCase().includes(kw)));
+    tbody.innerHTML = verbs.map((v) => `
+      <tr>
+        <td><b>${escHtml(v.v1)}</b></td>
+        <td style="color:var(--eng);font-weight:800">${escHtml(v.v2)}</td>
+        <td style="color:var(--math);font-weight:800">${escHtml(v.v3)}</td>
+        <td>${escHtml(v.vi)}</td>
+        <td><button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(v.speak)}')">🔊 Nghe</button></td>
+      </tr>
+    `).join('') || `<tr><td colspan="5" style="text-align:center;color:var(--mu)">Không tìm thấy động từ phù hợp.</td></tr>`;
+  },
+
   renderGrammarTab(box) {
     box.innerHTML = `
-      <div class="card" style="padding:14px 18px">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-          <div>
-            <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:1.25rem;color:var(--eng)">🌱 Ngữ Pháp Tiếng Anh Lấy Gốc &amp; Bảng Bất Quy Tắc</h2>
-            <p style="margin:2px 0 0;font-size:0.84rem;color:var(--mu)">Dành cho học sinh mọi khối lớp muốn nắm chắc bản chất Chủ ngữ, Chia thì, Mạo từ và 57 Động từ bất quy tắc V1–V2–V3.</p>
-          </div>
-          <div class="chip-group" style="margin:0">
-            <button class="chip ${this.grammarSubTab === 'foundation' ? 'sel' : ''}" onclick="EngApp.grammarSubTab='foundation';EngApp.render()">📚 10 Bài Công Thức Nền Tảng</button>
-            <button class="chip ${this.grammarSubTab === 'tables' ? 'sel' : ''}" onclick="EngApp.grammarSubTab='tables';EngApp.render()">📋 Bảng 57 Động Từ Bất Quy Tắc (V1–V2–V3)</button>
-          </div>
+      <div class="compact-toolbar">
+        <div class="chip-group" style="margin:0">
+          <button class="chip ${this.grammarSubTab === 'foundation' ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="EngApp.grammarSubTab='foundation';EngApp.render()">📚 10 Bài Ngữ Pháp Nền Tảng</button>
+          <button class="chip ${this.grammarSubTab === 'tables' ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="EngApp.grammarSubTab='tables';EngApp.render()">📋 57 Động Từ Bất Quy Tắc</button>
         </div>
       </div>
       <div id="eng-grammar-body"></div>
@@ -25575,32 +25665,21 @@ const EngApp = {
 
     const body = $('eng-grammar-body');
     if (this.grammarSubTab === 'tables') {
-      const kw = this.irrSearch.trim().toLowerCase();
-      const verbs = ENG_IRREGULAR_50.filter((v) => !kw || [v.v1, v.v2, v.v3, v.vi].some((s) => s.toLowerCase().includes(kw)));
       body.innerHTML = `
         <div class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-            <h3 style="margin:0;color:var(--eng)">📋 Bảng 57 Động Từ Bất Quy Tắc Cốt Lõi (V1 – V2 – V3)</h3>
-            <input type="search" class="search-input" placeholder="🔍 Tìm go, went, gone, đi..." value="${escHtml(this.irrSearch)}" oninput="EngApp.irrSearch=this.value;EngApp.render()">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+            <h3 style="margin:0;color:var(--eng);font-size:0.98rem">📋 57 Động Từ Bất Quy Tắc Cốt Lõi (V1 – V2 – V3)</h3>
+            <input id="eng-irr-search" type="search" class="search-input" style="padding:6px 10px;font-size:0.85rem" placeholder="🔍 Tìm go, went, gone, đi..." value="${escHtml(this.irrSearch)}" oninput="EngApp.irrSearch=this.value;EngApp.renderIrregularBody()">
           </div>
           <div class="table-wrap">
             <table class="clean-table">
-              <thead><tr><th>Nguyên mẫu (V1)</th><th>Quá khứ đơn (V2)</th><th>Quá khứ phân từ (V3)</th><th>Nghĩa tiếng Việt</th><th>Nghe 3 cột</th></tr></thead>
-              <tbody>
-                ${verbs.map((v) => `
-                  <tr>
-                    <td><b>${escHtml(v.v1)}</b></td>
-                    <td style="color:var(--eng);font-weight:800">${escHtml(v.v2)}</td>
-                    <td style="color:var(--math);font-weight:800">${escHtml(v.v3)}</td>
-                    <td>${escHtml(v.vi)}</td>
-                    <td><button class="speak-btn" onclick="EngApp.speakEn('${v.speak.replace(/'/g, "\\'")}')">🔊 Nghe</button></td>
-                  </tr>
-                `).join('')}
-              </tbody>
+              <thead><tr><th>Nguyên mẫu (V1)</th><th>Quá khứ đơn (V2)</th><th>Quá khứ phân từ (V3)</th><th>Nghĩa tiếng Việt</th><th>Nghe</th></tr></thead>
+              <tbody id="eng-irr-tbody"></tbody>
             </table>
           </div>
         </div>
       `;
+      this.renderIrregularBody();
       return;
     }
 
@@ -25652,7 +25731,7 @@ const EngApp = {
               ${ls.examples.map((ex) => `
                 <div class="example-row">
                   <div><div class="example-en">${escHtml(ex.en)}</div><div class="example-vi">${escHtml(ex.vi)}</div></div>
-                  <button class="speak-btn" onclick="EngApp.speakEn('${ex.en.replace(/'/g, "\\'")}')">🔊 Nghe</button>
+                  <button class="speak-btn" onclick="EngApp.speakEn('${escAttrJs(ex.en)}')">🔊 Nghe</button>
                 </div>
               `).join('')}
             </div>
@@ -25896,18 +25975,25 @@ const EngApp = {
 
   renderExamsTab(box) {
     const tests = typeof ENG_TESTS !== 'undefined' ? ENG_TESTS : [];
+    const activeG = this.curGrade;
     box.innerHTML = `
-      <div class="card" style="padding:14px 18px">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-          <div>
-            <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:1.25rem;color:var(--eng)">🔥 Phòng Thi Thử Lớp 1 – 12 &amp; Kho 700+ Câu Chuyên Sâu</h2>
-            <p style="margin:2px 0 0;font-size:0.84rem;color:var(--mu)">Tự động sinh đề kiểm tra cho mọi lớp 1–12, đề chuẩn hóa thi vào 10 / THPT và đại ngân hàng 700+ câu Lớp 8.</p>
-          </div>
-          <div class="chip-group" style="margin:0">
-            <button class="chip ${this.examSubTab === 'tests' ? 'sel' : ''}" onclick="EngApp.examSubTab='tests';EngApp.render()">📄 Sinh Đề Kiểm Tra Lớp 1–12 &amp; Đề Gốc</button>
-            <button class="chip ${this.examSubTab === 'mega8' ? 'sel' : ''}" onclick="EngApp.examSubTab='mega8';EngApp.render()">🔥 Kho 700+ Câu Chuyên Sâu (THCS / Lớp 8)</button>
-          </div>
+      <div class="compact-toolbar">
+        <div class="chip-group" style="margin:0">
+          <button class="chip ${this.examSubTab === 'tests' ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="EngApp.examSubTab='tests';EngApp.render()">📄 Sinh Đề Lớp ${activeG} &amp; Đề Chuẩn</button>
+          <button class="chip ${this.examSubTab === 'mega8' ? 'sel' : ''}" style="padding:5px 11px;font-size:0.82rem" onclick="EngApp.examSubTab='mega8';EngApp.render()">🔥 Kho 700+ Câu Chuyên Sâu</button>
         </div>
+        ${this.examSubTab === 'tests' ? `
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+            <select class="select-input" style="padding:5px 9px;font-size:0.8rem" onchange="EngApp.judgeMode=this.value;EngApp.render()" aria-label="Chế độ chấm điểm">
+              <option value="instant" ${this.judgeMode === 'instant' ? 'selected' : ''}>⚡ Chấm ngay</option>
+              <option value="submit" ${this.judgeMode === 'submit' ? 'selected' : ''}>📝 Nộp cuối đề</option>
+            </select>
+            <select class="select-input" style="padding:5px 9px;font-size:0.8rem" onchange="EngApp.shuffleOpt=this.value==='1';EngApp.render()" aria-label="Đảo câu">
+              <option value="1" ${this.shuffleOpt ? 'selected' : ''}>🔀 Đảo câu &amp; A–D</option>
+              <option value="0" ${!this.shuffleOpt ? 'selected' : ''}>📌 Giữ nguyên thứ tự</option>
+            </select>
+          </div>
+        ` : ''}
       </div>
       <div id="eng-exams-body"></div>
     `;
@@ -25916,34 +26002,12 @@ const EngApp = {
     if (this.examSubTab === 'tests') {
       body.innerHTML = `
         <div class="card">
-          <div style="display:flex;gap:18px;flex-wrap:wrap;background:var(--sf-2);padding:12px 14px;border-radius:14px;border:1px solid var(--ln);margin-bottom:16px">
-            <div>
-              <b style="font-size:0.84rem">Thứ tự câu &amp; đáp án:</b>
-              <div class="chip-group" style="margin:5px 0 0">
-                <button class="chip ${!this.shuffleOpt ? 'sel' : ''}" onclick="EngApp.shuffleOpt=false;EngApp.render()">Giữ nguyên</button>
-                <button class="chip ${this.shuffleOpt ? 'sel' : ''}" onclick="EngApp.shuffleOpt=true;EngApp.render()">Đảo câu &amp; đáp án A–D</button>
-              </div>
-            </div>
-            <div>
-              <b style="font-size:0.84rem">Chế độ chấm điểm:</b>
-              <div class="chip-group" style="margin:5px 0 0">
-                <button class="chip ${this.judgeMode === 'instant' ? 'sel' : ''}" onclick="EngApp.judgeMode='instant';EngApp.render()">⚡ Chọn là biết kết quả ngay</button>
-                <button class="chip ${this.judgeMode === 'submit' ? 'sel' : ''}" onclick="EngApp.judgeMode='submit';EngApp.render()">📝 Làm hết đề rồi nộp bài</button>
-              </div>
-            </div>
-          </div>
-
-          <h3 style="margin:0 0 8px;color:var(--eng)">⚡ 1. Tạo Đề Kiểm Tra Tự Động Theo Khối Lớp (Global Success Lớp 1 → 12)</h3>
-          <div class="chip-group" style="margin-bottom:8px">
-            ${['1','2','3','4','5','6','7','8','9','10','11','12'].map((g) => `
-              <button class="chip ${this.genGrade === g ? 'sel' : ''}" onclick="EngApp.genGrade='${g}';EngApp.render()">Lớp ${g}</button>
-            `).join('')}
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:22px">
-            ${[15, 25, 40].map((cnt) => `<button class="chip ${this.genCount === cnt ? 'sel' : ''}" onclick="EngApp.genCount=${cnt};EngApp.render()">${cnt} câu</button>`).join('')}
-            <button class="btn btn-eng btn-sm" onclick="EngApp.startGradeExam(EngApp.genGrade, 'hk1', EngApp.genCount)">🚀 Đề HK1 Lớp ${this.genGrade}</button>
-            <button class="btn btn-eng btn-sm" onclick="EngApp.startGradeExam(EngApp.genGrade, 'hk2', EngApp.genCount)">🚀 Đề HK2 Lớp ${this.genGrade}</button>
-            <button class="btn btn-primary btn-sm" onclick="EngApp.startGradeExam(EngApp.genGrade, 'all', EngApp.genCount)">🏆 Đề Cả Năm Lớp ${this.genGrade} (${this.genCount} câu)</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px">
+            <b style="color:var(--eng);font-size:0.94rem">⚡ Tạo Đề Lớp ${activeG}:</b>
+            ${[15, 25, 40].map((cnt) => `<button class="chip ${this.genCount === cnt ? 'sel' : ''}" style="padding:5px 9px;font-size:0.8rem" onclick="EngApp.genCount=${cnt};EngApp.render()">${cnt} câu</button>`).join('')}
+            <button class="btn btn-eng btn-sm" onclick="EngApp.startGradeExam(EngApp.curGrade, 'hk1', EngApp.genCount)">🚀 Đề HK1</button>
+            <button class="btn btn-eng btn-sm" onclick="EngApp.startGradeExam(EngApp.curGrade, 'hk2', EngApp.genCount)">🚀 Đề HK2</button>
+            <button class="btn btn-primary btn-sm" onclick="EngApp.startGradeExam(EngApp.curGrade, 'all', EngApp.genCount)">🏆 Đề Cả Năm (${this.genCount} câu)</button>
           </div>
 
           <h3 style="margin:0 0 10px;color:var(--eng)">📄 2. Bộ Đề Thi Chuẩn Hóa Có Đọc Điền Từ &amp; Đọc Hiểu</h3>
