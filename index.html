@@ -23177,6 +23177,276 @@ const MathToolsByGrade = {
   }
 };
 
+/* ==================== KHOA HỌC / TNXH / KHTN LỚP 1–6 THEO SGK KẾT NỐI TRI THỨC (KHÔNG CÓ KÝ HIỆU HÓA HỌC) ==================== */
+/* Mỗi câu hỏi: [câu hỏi, đáp án đúng, sai 1, sai 2, sai 3, giải thích ngắn] */
+const CHEM_JUNIOR = {
+  '1': {
+    subject: 'Tự nhiên & Xã hội 1',
+    intro: 'Em làm quen với cây cối, bầu trời và cách giữ gìn sức khỏe (đúng sách Tự nhiên và Xã hội lớp 1).',
+    topics: [
+      { key: 'j1_plants', icon: '🌱', title: 'Cây cối quanh em',
+        sum: ['Cây có rễ, thân, lá, hoa, quả.', 'Rễ giúp cây đứng vững và hút nước.', 'Cây cần nước và ánh sáng để lớn lên.'],
+        qs: [
+          ['Bộ phận nào của cây giúp cây đứng vững và hút nước?', 'Rễ', 'Lá', 'Hoa', 'Quả', 'Rễ cắm xuống đất để giữ cây và hút nước.'],
+          ['Cây cần gì để lớn lên?', 'Nước và ánh sáng', 'Kẹo và bánh', 'Đồ chơi', 'Tivi', 'Cây cần nước và ánh sáng mặt trời.'],
+          ['Bộ phận nào của cây thường có màu đẹp và mùi thơm?', 'Hoa', 'Rễ', 'Thân', 'Đất', 'Hoa có nhiều màu sắc và hương thơm.'],
+          ['Ăn quả chuối, quả cam là ta ăn bộ phận nào của cây?', 'Quả', 'Rễ', 'Thân', 'Đất', 'Chuối, cam là quả của cây.'],
+          ['Cây xanh mang lại cho chúng ta điều gì?', 'Bóng mát và không khí trong lành', 'Khói bụi', 'Rác thải', 'Tiếng ồn', 'Cây xanh che nắng và làm sạch không khí.']
+        ] },
+      { key: 'j1_sky', icon: '☀️', title: 'Bầu trời và thời tiết',
+        sum: ['Ban ngày có Mặt Trời.', 'Ban đêm có Mặt Trăng và các vì sao.', 'Trời mưa dùng ô, áo mưa; trời nắng đội mũ.'],
+        qs: [
+          ['Ban ngày trên bầu trời ta thấy vật nào sáng nhất?', 'Mặt Trời', 'Mặt Trăng', 'Ngôi sao', 'Đám mây đen', 'Mặt Trời chiếu sáng cho ban ngày.'],
+          ['Ban đêm ta thường thấy gì trên bầu trời?', 'Mặt Trăng và các vì sao', 'Mặt Trời', 'Cầu vồng', 'Mưa đá', 'Ban đêm có Mặt Trăng và sao.'],
+          ['Trời mưa, em nên mang gì khi đi học?', 'Áo mưa hoặc ô', 'Kính bơi', 'Quạt giấy', 'Mũ len', 'Áo mưa, ô giúp em không bị ướt.'],
+          ['Trời nắng gắt, em nên làm gì?', 'Đội mũ nón', 'Đi chân đất giữa trời', 'Không uống nước', 'Mặc áo mưa', 'Mũ nón che nắng cho em.'],
+          ['Cầu vồng thường xuất hiện khi nào?', 'Sau cơn mưa có nắng', 'Khi trời tối', 'Khi có bão', 'Giữa đêm khuya', 'Cầu vồng hiện sau mưa khi có nắng.']
+        ] },
+      { key: 'j1_health', icon: '💧', title: 'Giữ gìn sức khỏe',
+        sum: ['Rửa tay bằng xà phòng trước khi ăn.', 'Ăn rau, trái cây và uống đủ nước.', 'Đánh răng sáng, tối và ngủ đủ giấc.'],
+        qs: [
+          ['Em nên làm gì trước khi ăn cơm?', 'Rửa tay bằng xà phòng', 'Chạy nhảy', 'Xem tivi', 'Ăn kẹo', 'Rửa tay giúp diệt vi khuẩn.'],
+          ['Em nên đánh răng khi nào?', 'Sáng ngủ dậy và tối trước khi đi ngủ', 'Chỉ khi đau răng', 'Mỗi tuần một lần', 'Không cần đánh răng', 'Đánh răng sáng, tối giúp răng chắc khỏe.'],
+          ['Thức ăn nào tốt cho sức khỏe?', 'Rau xanh và trái cây', 'Kẹo ngọt thật nhiều', 'Nước ngọt có ga', 'Đồ chiên rán nhiều dầu', 'Rau và trái cây cho cơ thể vitamin.'],
+          ['Mỗi ngày em cần uống gì để cơ thể khỏe mạnh?', 'Nước lọc đun sôi để nguội', 'Nước ngọt có ga', 'Trà đá bẩn', 'Nước ao hồ', 'Nước sạch giúp cơ thể khỏe.'],
+          ['Khi học bài, em nên ngồi thế nào?', 'Ngồi thẳng lưng, đủ ánh sáng', 'Nằm sấp', 'Cúi sát vào vở', 'Ngồi trong chỗ tối', 'Ngồi đúng tư thế bảo vệ mắt và cột sống.']
+        ] }
+    ]
+  },
+  '2': {
+    subject: 'Tự nhiên & Xã hội 2',
+    intro: 'Em tìm hiểu cây cối, con vật, cơ thể người và Mặt Trời (đúng sách Tự nhiên và Xã hội lớp 2).',
+    topics: [
+      { key: 'j2_plant_animal', icon: '🐟', title: 'Cây cối và con vật',
+        sum: ['Cây và con vật sống ở nhiều nơi: trên cạn, dưới nước.', 'Chim biết bay, cá biết bơi.', 'Cây cần được tưới nước và chăm sóc.'],
+        qs: [
+          ['Con cá sống ở đâu?', 'Dưới nước', 'Trên cây', 'Trong hang khô', 'Trên mây', 'Cá sống và bơi dưới nước.'],
+          ['Con vật nào biết bay?', 'Chim', 'Cá', 'Trâu', 'Rùa', 'Chim có cánh nên bay được.'],
+          ['Hoa sen sống ở đâu?', 'Dưới nước (ao, đầm)', 'Trên sa mạc', 'Trên núi tuyết', 'Trong hang tối', 'Sen mọc ở ao, đầm có nước.'],
+          ['Con vật nào cho chúng ta sữa?', 'Con bò', 'Con gà', 'Con cá', 'Con chim', 'Bò sữa cho sữa để uống.'],
+          ['Để cây xanh tươi tốt, em cần làm gì?', 'Tưới nước đúng lúc', 'Không cho nước', 'Nhổ rễ', 'Bẻ cành', 'Cây cần nước để sống và lớn.']
+        ] },
+      { key: 'j2_body', icon: '🫁', title: 'Cơ thể của em',
+        sum: ['Xương và cơ giúp ta đi, chạy, nhảy.', 'Mũi và phổi giúp ta thở.', 'Miệng, dạ dày, ruột giúp tiêu hóa thức ăn.'],
+        qs: [
+          ['Chúng ta dùng cơ quan nào để thở?', 'Mũi và phổi', 'Tai', 'Mắt', 'Tay', 'Ta hít thở bằng mũi và phổi.'],
+          ['Thức ăn đi vào cơ thể qua bộ phận nào đầu tiên?', 'Miệng', 'Mũi', 'Tai', 'Mắt', 'Ta ăn bằng miệng.'],
+          ['Xương và cơ giúp ta làm gì?', 'Đi, chạy, nhảy', 'Nhìn', 'Nghe', 'Ngửi', 'Xương, cơ là cơ quan vận động.'],
+          ['Để xương chắc khỏe em nên ăn uống gì?', 'Sữa, cá, tôm, cua', 'Chỉ ăn kẹo', 'Chỉ uống nước ngọt', 'Nhịn ăn', 'Sữa, cá, tôm giúp xương chắc khỏe.'],
+          ['Em nên ngồi học thế nào để không bị cong vẹo cột sống?', 'Ngồi thẳng lưng', 'Cúi gập người', 'Nằm học', 'Ngồi lệch một bên', 'Ngồi thẳng giúp cột sống khỏe.']
+        ] },
+      { key: 'j2_sun', icon: '🌅', title: 'Mặt Trời và thời tiết',
+        sum: ['Mặt Trời mọc ở hướng Đông, lặn ở hướng Tây.', 'Mặt Trời cho ánh sáng và sức nóng.', 'Gió là không khí chuyển động.'],
+        qs: [
+          ['Mặt Trời mọc ở hướng nào?', 'Đông', 'Tây', 'Nam', 'Bắc', 'Mặt Trời mọc ở hướng Đông.'],
+          ['Mặt Trời lặn ở hướng nào?', 'Tây', 'Đông', 'Nam', 'Bắc', 'Mặt Trời lặn ở hướng Tây.'],
+          ['Mặt Trời cho Trái Đất những gì?', 'Ánh sáng và sức nóng', 'Chỉ có bóng tối', 'Chỉ có tuyết', 'Chỉ có gió', 'Mặt Trời chiếu sáng và sưởi ấm.'],
+          ['Khi trời lạnh, em nên làm gì?', 'Mặc áo ấm', 'Mặc áo mỏng', 'Tắm nước lạnh', 'Ra ngoài không mặc áo', 'Áo ấm giữ ấm cho cơ thể.'],
+          ['Gió là gì?', 'Không khí chuyển động', 'Nước chảy', 'Đất di chuyển', 'Mây rơi xuống', 'Không khí chuyển động tạo ra gió.']
+        ] }
+    ]
+  },
+  '3': {
+    subject: 'Tự nhiên & Xã hội 3',
+    intro: 'Em tìm hiểu thực vật, động vật, cơ quan hô hấp, tuần hoàn và Trái Đất (đúng sách Tự nhiên và Xã hội lớp 3).',
+    topics: [
+      { key: 'j3_plant_animal', icon: '🌿', title: 'Thực vật và động vật',
+        sum: ['Rễ hút nước, thân nâng đỡ cây, lá nhận ánh sáng để tạo thức ăn.', 'Thú đẻ con và nuôi con bằng sữa.', 'Chim có lông vũ, có cánh và đẻ trứng.'],
+        qs: [
+          ['Bộ phận nào của cây hút nước và chất dinh dưỡng từ đất?', 'Rễ', 'Lá', 'Hoa', 'Quả', 'Rễ hút nước và muối khoáng trong đất.'],
+          ['Lá cây có vai trò gì?', 'Nhận ánh sáng, tạo thức ăn nuôi cây', 'Hút nước từ đất', 'Giữ cây đứng vững', 'Để cây có mùi thơm', 'Lá nhận ánh sáng để tạo thức ăn cho cây.'],
+          ['Động vật nào đẻ con và nuôi con bằng sữa?', 'Con trâu', 'Con gà', 'Con rắn', 'Con cá', 'Trâu là loài thú nuôi con bằng sữa.'],
+          ['Đặc điểm của loài chim là gì?', 'Có lông vũ, có cánh, đẻ trứng', 'Có vảy, bơi dưới nước', 'Có bốn chân, đẻ con', 'Không có xương', 'Chim có lông vũ, có cánh và đẻ trứng.'],
+          ['Thân cây có vai trò gì?', 'Nâng đỡ cây, dẫn nước và chất dinh dưỡng', 'Chỉ để làm đẹp', 'Chỉ để ra hoa', 'Chỉ để hút ánh sáng', 'Thân nâng đỡ và dẫn nước, chất dinh dưỡng.']
+        ] },
+      { key: 'j3_body', icon: '❤️', title: 'Hô hấp và tuần hoàn',
+        sum: ['Mũi, khí quản, phổi giúp ta thở.', 'Tim và mạch máu đưa máu đi nuôi cơ thể.', 'Tránh khói thuốc lá, hít thở không khí sạch.'],
+        qs: [
+          ['Cơ quan nào bơm máu đi khắp cơ thể?', 'Tim', 'Phổi', 'Dạ dày', 'Gan', 'Tim co bóp đưa máu đi khắp cơ thể.'],
+          ['Cơ quan nào giúp ta thở?', 'Phổi', 'Tim', 'Dạ dày', 'Ruột', 'Phổi giúp cơ thể hô hấp.'],
+          ['Để bảo vệ cơ quan hô hấp em nên làm gì?', 'Đeo khẩu trang nơi nhiều bụi, tránh khói thuốc', 'Hút thuốc lá', 'Chơi trong đám khói', 'Nhịn thở', 'Không khí sạch giúp phổi khỏe.'],
+          ['Máu chảy trong cơ thể qua bộ phận nào?', 'Mạch máu', 'Xương', 'Tóc', 'Móng tay', 'Máu lưu thông trong mạch máu.'],
+          ['Khi chạy nhảy nhiều, tim đập như thế nào?', 'Nhanh hơn', 'Chậm hơn', 'Ngừng đập', 'Không thay đổi', 'Vận động nhiều làm tim đập nhanh hơn.']
+        ] },
+      { key: 'j3_earth', icon: '🌍', title: 'Trái Đất và Mặt Trăng',
+        sum: ['Trái Đất quay quanh Mặt Trời.', 'Mặt Trăng quay quanh Trái Đất.', 'Bề mặt Trái Đất có lục địa và đại dương.'],
+        qs: [
+          ['Trái Đất quay quanh vật nào?', 'Mặt Trời', 'Mặt Trăng', 'Sao Hỏa', 'Một ngọn núi', 'Trái Đất chuyển động quanh Mặt Trời.'],
+          ['Mặt Trăng quay quanh vật nào?', 'Trái Đất', 'Mặt Trời', 'Sao Kim', 'Đám mây', 'Mặt Trăng là vệ tinh của Trái Đất.'],
+          ['Bề mặt Trái Đất gồm những phần nào?', 'Lục địa và đại dương', 'Chỉ có đất', 'Chỉ có băng', 'Chỉ có sa mạc', 'Có đất liền (lục địa) và biển (đại dương).'],
+          ['Hướng ngược với hướng Đông là hướng nào?', 'Tây', 'Nam', 'Bắc', 'Đông Bắc', 'Đông đối diện với Tây.'],
+          ['Bốn hướng chính gồm những hướng nào?', 'Đông, Tây, Nam, Bắc', 'Trên, dưới, trái, phải', 'Sáng, trưa, chiều, tối', 'Xuân, hạ, thu, đông', 'Bốn hướng chính là Đông, Tây, Nam, Bắc.']
+        ] }
+    ]
+  },
+  '4': {
+    subject: 'Khoa học 4',
+    intro: 'Em tìm hiểu nước, không khí, âm thanh, ánh sáng và nhiệt (đúng sách Khoa học lớp 4).',
+    topics: [
+      { key: 'j4_water', icon: '💧', title: 'Nước',
+        sum: ['Nước có 3 thể: rắn (nước đá), lỏng, khí (hơi nước).', 'Nước sạch trong suốt, không màu, không mùi, không vị.', 'Nước bay hơi, ngưng tụ rồi rơi xuống thành mưa.'],
+        qs: [
+          ['Nước đá thuộc thể nào của nước?', 'Thể rắn', 'Thể lỏng', 'Thể khí', 'Không phải nước', 'Nước đá là nước ở thể rắn.'],
+          ['Nước bay hơi sẽ biến thành gì?', 'Hơi nước', 'Nước đá', 'Đất', 'Dầu', 'Nước bay hơi thành hơi nước.'],
+          ['Sự biến đổi nước lỏng thành hơi nước gọi là gì?', 'Sự bay hơi', 'Sự ngưng tụ', 'Sự đông đặc', 'Sự nóng chảy', 'Nước lỏng thành hơi là sự bay hơi.'],
+          ['Hơi nước gặp lạnh thành những giọt nước nhỏ gọi là gì?', 'Sự ngưng tụ', 'Sự bay hơi', 'Sự nóng chảy', 'Sự cháy', 'Hơi nước gặp lạnh ngưng tụ thành nước.'],
+          ['Nước sạch có đặc điểm nào?', 'Trong suốt, không màu, không mùi, không vị', 'Có màu đục', 'Có mùi hôi', 'Có vị lạ', 'Nước sạch trong và không mùi vị.'],
+          ['Nước chảy theo hướng nào?', 'Từ chỗ cao xuống chỗ thấp', 'Từ chỗ thấp lên chỗ cao', 'Chỉ chảy sang phải', 'Không bao giờ chảy', 'Nước chảy từ cao xuống thấp.']
+        ] },
+      { key: 'j4_air', icon: '🌬️', title: 'Không khí',
+        sum: ['Không khí không màu, không mùi, không vị.', 'Khí oxygen (ô-xi) cần cho sự thở và sự cháy.', 'Gió là không khí chuyển động; khói bụi làm ô nhiễm.'],
+        qs: [
+          ['Khí nào trong không khí cần cho sự thở và sự cháy?', 'Khí oxygen (ô-xi)', 'Khí hydrogen', 'Hơi nước', 'Bụi', 'Oxygen duy trì sự sống và sự cháy.'],
+          ['Không khí sạch có đặc điểm nào?', 'Không màu, không mùi, không vị', 'Có màu đen', 'Có mùi khét', 'Có vị chua', 'Không khí sạch không màu, không mùi, không vị.'],
+          ['Gió là gì?', 'Không khí chuyển động', 'Nước chuyển động', 'Đất chuyển động', 'Ánh sáng', 'Không khí chuyển động tạo ra gió.'],
+          ['Nguyên nhân nào gây ô nhiễm không khí?', 'Khói xe, khói nhà máy, đốt rác', 'Trồng nhiều cây', 'Đi xe đạp', 'Tưới nước cho cây', 'Khói bụi làm ô nhiễm không khí.'],
+          ['Để giữ không khí trong lành em nên làm gì?', 'Trồng cây xanh, không đốt rác', 'Đốt rác sau nhà', 'Xả khói ra đường', 'Chặt hết cây', 'Cây xanh làm sạch không khí.']
+        ] },
+      { key: 'j4_sound', icon: '🔊', title: 'Âm thanh',
+        sum: ['Âm thanh do vật rung động phát ra.', 'Âm thanh truyền qua chất khí, chất lỏng, chất rắn.', 'Tiếng ồn quá to gây hại cho tai.'],
+        qs: [
+          ['Âm thanh do đâu phát ra?', 'Vật rung động', 'Vật đứng yên', 'Vật nằm im', 'Ánh sáng', 'Vật rung động tạo ra âm thanh.'],
+          ['Âm thanh có thể truyền qua những chất nào?', 'Chất khí, chất lỏng và chất rắn', 'Chỉ chất khí', 'Chỉ chất lỏng', 'Không truyền qua chất nào', 'Âm thanh truyền qua cả ba loại chất.'],
+          ['Tiếng ồn quá to kéo dài gây hại gì?', 'Hại cho tai, giảm thính lực', 'Giúp mắt sáng hơn', 'Giúp ăn ngon', 'Giúp cao lớn', 'Tiếng ồn lớn làm tổn hại thính giác.'],
+          ['Khi gảy dây đàn ta nghe tiếng vì sao?', 'Dây đàn rung động', 'Dây đàn đứng yên', 'Dây đàn bị đứt', 'Dây đàn bị ướt', 'Dây đàn rung nên phát ra tiếng.'],
+          ['Âm thanh nào được xem là tiếng ồn?', 'Tiếng khoan, còi xe quá to', 'Tiếng chim hót nhẹ', 'Tiếng suối chảy', 'Tiếng gió nhẹ', 'Tiếng quá to gây khó chịu là tiếng ồn.']
+        ] },
+      { key: 'j4_light_heat', icon: '☀️', title: 'Ánh sáng và nhiệt',
+        sum: ['Ánh sáng truyền theo đường thẳng.', 'Vật chắn sáng tạo ra bóng tối.', 'Nhiệt truyền từ vật nóng sang vật lạnh; kim loại dẫn nhiệt tốt.'],
+        qs: [
+          ['Ánh sáng truyền theo đường nào?', 'Đường thẳng', 'Đường cong', 'Đường tròn', 'Đường ngoằn ngoèo', 'Ánh sáng truyền theo đường thẳng.'],
+          ['Vật nào cho ánh sáng truyền qua hoàn toàn?', 'Kính trong', 'Tấm gỗ', 'Tờ bìa cứng', 'Tấm kim loại', 'Kính trong suốt cho ánh sáng đi qua.'],
+          ['Bóng của vật được tạo ra khi nào?', 'Khi ánh sáng bị vật cản chắn lại', 'Khi không có vật nào', 'Khi trời mưa', 'Khi trời tối hoàn toàn', 'Vật chắn sáng tạo ra bóng.'],
+          ['Chiếc muỗng kim loại nhúng vào nước nóng sẽ thế nào?', 'Nóng lên vì kim loại dẫn nhiệt tốt', 'Lạnh đi', 'Không đổi', 'Tan chảy ngay', 'Kim loại dẫn nhiệt tốt nên muỗng nóng lên.'],
+          ['Nhiệt truyền theo chiều nào?', 'Từ vật nóng sang vật lạnh', 'Từ vật lạnh sang vật nóng', 'Không truyền', 'Chỉ truyền lên trên', 'Nhiệt truyền từ vật nóng sang vật lạnh.'],
+          ['Vật nào cách nhiệt tốt?', 'Gỗ', 'Đồng', 'Nhôm', 'Sắt', 'Gỗ dẫn nhiệt kém nên cách nhiệt tốt.']
+        ] }
+    ]
+  },
+  '5': {
+    subject: 'Khoa học 5',
+    intro: 'Em tìm hiểu dung dịch, sự biến đổi của chất, vật liệu và năng lượng (đúng sách Khoa học lớp 5).',
+    topics: [
+      { key: 'j5_solution', icon: '🥤', title: 'Dung dịch và sự biến đổi của chất',
+        sum: ['Hòa tan đường, muối vào nước ta được dung dịch.', 'Biến đổi không tạo chất mới: nước đá tan, nước bay hơi.', 'Biến đổi tạo chất mới: giấy cháy, sắt gỉ, đường cháy đen.'],
+        qs: [
+          ['Hòa tan đường vào nước ta được gì?', 'Dung dịch nước đường', 'Một cục đá', 'Khí', 'Dầu ăn', 'Đường tan trong nước tạo thành dung dịch.'],
+          ['Nước đá tan thành nước lỏng, đó là biến đổi như thế nào?', 'Không tạo ra chất mới', 'Tạo ra chất mới', 'Tạo ra khí độc', 'Tạo ra kim loại', 'Nước vẫn là nước, chỉ đổi thể.'],
+          ['Đốt tờ giấy thành tro là biến đổi nào?', 'Biến đổi tạo ra chất mới (hóa học)', 'Không tạo chất mới', 'Chỉ là bay hơi', 'Chỉ là đông đặc', 'Giấy cháy thành tro và khói là chất mới.'],
+          ['Đinh sắt để lâu ngoài trời ẩm bị gỉ là biến đổi nào?', 'Biến đổi hóa học', 'Biến đổi chỉ đổi thể', 'Không có biến đổi', 'Sắt hóa thành nước', 'Gỉ sắt là chất mới được tạo ra.'],
+          ['Muốn muối tan nhanh hơn trong nước ta nên làm gì?', 'Khuấy đều và dùng nước ấm', 'Để yên', 'Dùng nước đá', 'Đổ thật nhiều muối một lúc', 'Khuấy và nước ấm giúp tan nhanh hơn.'],
+          ['Hỗn hợp nào KHÔNG phải là dung dịch?', 'Cát trộn với nước', 'Muối hòa trong nước', 'Đường hòa trong nước', 'Nước chanh pha đường', 'Cát không tan trong nước.']
+        ] },
+      { key: 'j5_materials', icon: '🏗️', title: 'Vật liệu quanh ta',
+        sum: ['Kim loại (sắt, đồng, nhôm) dẫn điện, dẫn nhiệt.', 'Gang, thép làm cầu, đường ray; xi măng, gạch ngói để xây nhà.', 'Thủy tinh trong suốt; cao su, chất dẻo, tơ sợi dùng làm đồ dùng.'],
+        qs: [
+          ['Lõi dây điện thường được làm bằng kim loại nào?', 'Đồng', 'Chì', 'Vàng', 'Thiếc', 'Đồng dẫn điện tốt, giá hợp lý.'],
+          ['Thép thường được dùng để làm gì?', 'Khung nhà, cầu, đường ray', 'Làm bóng đèn', 'Làm kính', 'Làm vải', 'Thép rất cứng và bền.'],
+          ['Vật liệu nào trong suốt và dễ vỡ?', 'Thủy tinh', 'Gỗ', 'Thép', 'Cao su', 'Thủy tinh trong suốt, giòn.'],
+          ['Vật liệu nào dùng để trộn vữa xây nhà?', 'Xi măng', 'Cao su', 'Thủy tinh', 'Tơ tằm', 'Xi măng trộn cát, nước làm vữa.'],
+          ['Săm, lốp xe thường làm bằng chất liệu nào?', 'Cao su', 'Thủy tinh', 'Gạch', 'Giấy', 'Cao su đàn hồi tốt.'],
+          ['Tơ sợi tự nhiên có nguồn gốc từ đâu?', 'Cây bông, con tằm', 'Dầu mỏ', 'Đá vôi', 'Quặng sắt', 'Bông và tơ tằm là tơ sợi tự nhiên.']
+        ] },
+      { key: 'j5_energy', icon: '🔋', title: 'Năng lượng',
+        sum: ['Năng lượng Mặt Trời, gió, nước chảy là năng lượng sạch.', 'Than đá, dầu mỏ là chất đốt, có hạn và gây ô nhiễm.', 'Tiết kiệm điện: tắt đèn, quạt khi không dùng.'],
+        qs: [
+          ['Pin mặt trời lấy năng lượng từ đâu?', 'Ánh sáng Mặt Trời', 'Than đá', 'Dầu mỏ', 'Gió', 'Pin mặt trời biến ánh sáng thành điện.'],
+          ['Than đá và dầu mỏ thuộc loại nào?', 'Chất đốt (nhiên liệu) có hạn', 'Năng lượng vô hạn', 'Vật liệu cách điện', 'Thức ăn', 'Than, dầu là chất đốt sẽ cạn dần.'],
+          ['Tua-bin gió dùng gì để tạo ra điện?', 'Sức gió', 'Sức nóng của lửa', 'Dầu mỏ', 'Khí gas', 'Gió quay cánh quạt để phát điện.'],
+          ['Cách nào giúp tiết kiệm điện?', 'Tắt đèn, quạt khi ra khỏi phòng', 'Bật đèn cả ngày', 'Mở tivi không xem', 'Cắm sạc suốt đêm', 'Tắt thiết bị khi không dùng.'],
+          ['Nhà máy thủy điện dùng gì để phát điện?', 'Nước chảy từ trên cao', 'Khói than', 'Ánh trăng', 'Cát', 'Nước chảy làm quay máy phát điện.'],
+          ['Đốt than đá nhiều gây hại gì?', 'Khói bụi làm ô nhiễm không khí', 'Làm không khí sạch hơn', 'Làm mát trời', 'Làm đất màu mỡ', 'Đốt than thải nhiều khói bụi.']
+        ] }
+    ]
+  },
+  '6': {
+    subject: 'Khoa học tự nhiên 6',
+    intro: 'Em tìm hiểu chất quanh ta, oxygen – không khí, vật liệu – nhiên liệu và hỗn hợp (đúng sách KHTN lớp 6).',
+    topics: [
+      { key: 'j6_states', icon: '🧊', title: 'Ba thể của chất',
+        sum: ['Chất tồn tại ở 3 thể: rắn, lỏng, khí.', 'Thể rắn có hình dạng xác định; thể khí dễ bị nén.', 'Các quá trình: nóng chảy, đông đặc, bay hơi, ngưng tụ, sôi.'],
+        qs: [
+          ['Chất nào sau đây ở thể khí ở nhiệt độ phòng?', 'Khí oxygen', 'Nước', 'Sắt', 'Dầu ăn', 'Oxygen là chất khí.'],
+          ['Quá trình nước lỏng thành nước đá gọi là gì?', 'Sự đông đặc', 'Sự nóng chảy', 'Sự bay hơi', 'Sự ngưng tụ', 'Lỏng sang rắn là sự đông đặc.'],
+          ['Sự chuyển từ thể rắn sang thể lỏng gọi là gì?', 'Sự nóng chảy', 'Sự đông đặc', 'Sự ngưng tụ', 'Sự sôi', 'Rắn sang lỏng là nóng chảy.'],
+          ['Thể nào của chất dễ bị nén nhất?', 'Thể khí', 'Thể rắn', 'Thể lỏng', 'Cả ba như nhau', 'Các hạt khí ở xa nhau nên dễ nén.'],
+          ['Chất ở thể lỏng có đặc điểm nào?', 'Có thể tích xác định, không có hình dạng cố định', 'Có hình dạng cố định', 'Dễ bị nén', 'Không có thể tích', 'Chất lỏng chảy theo hình bình chứa.'],
+          ['Nước sôi ở bao nhiêu độ C trong điều kiện thường?', '100 °C', '0 °C', '50 °C', '37 °C', 'Nước sôi ở 100 °C.']
+        ] },
+      { key: 'j6_air', icon: '💨', title: 'Oxygen và không khí',
+        sum: ['Không khí gồm khoảng 21% oxygen, 78% nitrogen, còn lại là khí khác.', 'Oxygen cần cho sự hô hấp và sự cháy.', 'Khí thải, khói bụi gây ô nhiễm không khí.'],
+        qs: [
+          ['Oxygen chiếm khoảng bao nhiêu thể tích không khí?', 'Khoảng 21% (1/5)', 'Khoảng 78%', 'Khoảng 50%', 'Khoảng 1%', 'Oxygen chiếm khoảng 1/5 thể tích.'],
+          ['Nitrogen chiếm khoảng bao nhiêu thể tích không khí?', 'Khoảng 78% (4/5)', 'Khoảng 21%', 'Khoảng 10%', 'Khoảng 1%', 'Nitrogen chiếm phần lớn không khí.'],
+          ['Oxygen cần thiết cho điều gì?', 'Sự hô hấp và sự cháy', 'Chỉ để làm lạnh', 'Chỉ để làm nước', 'Không cần cho ai', 'Sinh vật thở và vật cháy đều cần oxygen.'],
+          ['Nguyên nhân gây ô nhiễm không khí là gì?', 'Khí thải xe cộ, nhà máy, đốt rơm rạ', 'Trồng thêm cây xanh', 'Dùng xe đạp', 'Tưới nước cho cây', 'Khí thải, khói bụi gây ô nhiễm.'],
+          ['Khí nào gây hiệu ứng nhà kính chủ yếu?', 'Carbon dioxide (CO₂)', 'Oxygen', 'Nitrogen', 'Helium', 'CO₂ giữ nhiệt làm Trái Đất nóng lên.'],
+          ['Úp cốc kín lên ngọn nến, nến tắt vì sao?', 'Hết oxygen để cháy', 'Có quá nhiều oxygen', 'Cốc quá lạnh', 'Nến bị ướt', 'Không còn oxygen thì nến tắt.']
+        ] },
+      { key: 'j6_materials', icon: '⛽', title: 'Vật liệu, nhiên liệu, nguyên liệu',
+        sum: ['Vật liệu: kim loại, nhựa, cao su, gỗ, gốm, thủy tinh.', 'Nhiên liệu: than, xăng, dầu, khí gas (cháy tỏa nhiệt).', 'Nguyên liệu: quặng, đá vôi, dầu thô để sản xuất ra vật liệu.'],
+        qs: [
+          ['Xăng, dầu, khí gas thuộc loại nào?', 'Nhiên liệu', 'Vật liệu cách điện', 'Lương thực', 'Nguyên liệu làm giấy', 'Chúng cháy tỏa nhiệt nên là nhiên liệu.'],
+          ['Vật liệu nào dẫn điện tốt dùng làm lõi dây điện?', 'Đồng', 'Nhựa', 'Gỗ', 'Cao su', 'Kim loại đồng dẫn điện tốt.'],
+          ['Quặng sắt là nguyên liệu để sản xuất gì?', 'Gang và thép', 'Giấy', 'Thủy tinh', 'Đường', 'Quặng sắt dùng luyện gang, thép.'],
+          ['Vật liệu nào cách điện tốt?', 'Nhựa và cao su', 'Đồng', 'Nhôm', 'Sắt', 'Nhựa, cao su không dẫn điện.'],
+          ['Nhiên liệu cháy tốt cần điều kiện nào?', 'Có đủ oxygen', 'Thiếu oxygen', 'Ngâm trong nước', 'Để nơi lạnh', 'Đủ oxygen giúp cháy hoàn toàn.'],
+          ['Nguyên liệu chính để sản xuất xi măng là gì?', 'Đá vôi (và đất sét)', 'Cát trắng', 'Gỗ', 'Muối ăn', 'Xi măng được làm từ đá vôi và đất sét.']
+        ] },
+      { key: 'j6_mixture', icon: '🧂', title: 'Hỗn hợp và tách chất',
+        sum: ['Hỗn hợp gồm hai chất trở lên trộn lẫn; chất tinh khiết chỉ có một chất.', 'Tách chất: lọc, cô cạn, chiết, dùng nam châm.', 'Nước muối là dung dịch; cát trong nước là huyền phù.'],
+        qs: [
+          ['Nước muối thuộc loại nào?', 'Hỗn hợp (dung dịch)', 'Chất tinh khiết', 'Kim loại', 'Chất khí', 'Muối hòa tan trong nước tạo hỗn hợp.'],
+          ['Muốn tách cát ra khỏi nước, ta dùng cách nào?', 'Lọc', 'Cô cạn', 'Dùng nam châm', 'Đun sôi', 'Cát không tan nên lọc được.'],
+          ['Muốn thu muối ăn từ nước biển, ta làm gì?', 'Cô cạn (làm bay hơi nước)', 'Lọc bằng giấy', 'Dùng nam châm', 'Để đông lạnh', 'Nước bay hơi, muối còn lại.'],
+          ['Nước cất là loại gì?', 'Chất tinh khiết', 'Hỗn hợp nhiều chất', 'Nước muối', 'Nước đường', 'Nước cất chỉ gồm nước.'],
+          ['Tách bột sắt khỏi cát bằng cách nào?', 'Dùng nam châm', 'Dùng phễu lọc', 'Đun nóng', 'Cô cạn', 'Nam châm hút sắt, không hút cát.'],
+          ['Dầu ăn trộn với nước, ta tách bằng cách nào?', 'Dùng phễu chiết', 'Dùng nam châm', 'Cô cạn muối', 'Đốt cháy', 'Dầu nổi, nước chìm, tách bằng phễu chiết.']
+        ] }
+    ]
+  }
+};
+
+const ChemJunior = {
+  renderMenu(box, gn) {
+    const pack = CHEM_JUNIOR[String(gn)];
+    if (!pack) return;
+    box.innerHTML = `
+      <div class="compact-toolbar">
+        <div>
+          <b style="color:var(--chem);font-size:0.95rem">🌟 ${pack.subject}</b>
+          <span class="ftag" style="margin-left:6px">Theo sách Kết nối tri thức · Có giải thích từng câu</span>
+        </div>
+      </div>
+      <div class="tip-box" style="margin:0 0 12px;padding:9px 13px;font-size:0.86rem">${escHtml(pack.intro)}</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px">
+        ${pack.topics.map((t) => `
+          <div class="card" style="margin:0;display:flex;flex-direction:column;gap:8px">
+            <div style="font-weight:900;font-size:1.02rem;color:var(--chem)">${t.icon} ${escHtml(t.title)}</div>
+            <ul style="margin:0;padding-left:18px;font-size:0.86rem;color:var(--tx-2);display:grid;gap:3px">
+              ${t.sum.map((s) => `<li>${escHtml(s)}</li>`).join('')}
+            </ul>
+            <button class="btn btn-chem btn-sm btn-block" style="margin-top:auto" onclick="ChemApp.startGame('jr:${t.key}')">✏️ Làm bài (${t.qs.length} câu)</button>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  },
+
+  buildPool(key) {
+    for (const g of Object.keys(CHEM_JUNIOR)) {
+      const t = CHEM_JUNIOR[g].topics.find((x) => x.key === key);
+      if (t) {
+        return t.qs.map((r) => ({
+          q: r[0], a: r[1], sub: `${t.icon} ${t.title}`, hint: r[5],
+          mode: 'calc_prob', forceMcq: true, opts: shuffleArr([r[1], r[2], r[3], r[4]])
+        }));
+      }
+    }
+    return [];
+  }
+};
+
   /* ==================== app_core_math_chem.js ==================== */
 /* ==================== CORE APP, HOME DASHBOARD, MATH & CHEMISTRY LOGIC ==================== */
 const $ = (id) => document.getElementById(id);
@@ -23518,7 +23788,7 @@ const App = {
     const backBtn = $('btn-back-home');
     const subjLbl = $('active-subj-label');
     const gn = parseInt(this.studentGrade, 10);
-    const chemTitle = !isNaN(gn) && gn <= 5 ? '🧪 Khoa Học & Nguyên Tố' : (!isNaN(gn) && gn === 6 ? '🧪 KHTN & Nguyên Tố' : '🧪 Hóa Học');
+    const chemTitle = !isNaN(gn) && gn <= 3 ? '🌟 Tự Nhiên & Xã Hội' : (!isNaN(gn) && gn <= 5 ? '🌟 Khoa Học' : (gn === 6 ? '🌟 KHTN 6' : (gn === 7 ? '🧪 KHTN 7' : '🧪 Hóa Học')));
     const namesHtml = { math: '📐 Toán Học', eng: `${UK_FLAG_ICON_SM} Tiếng Anh`, chem: chemTitle };
     if (backBtn) backBtn.hidden = subj === 'home';
     if (subjLbl) {
@@ -23553,19 +23823,25 @@ const App = {
     let chemCardTitle = 'Hóa Học';
     let chemDesc = `8 chế độ ôn tập IUPAC, Bảng tuần hoàn đủ 118 nguyên tố, Bảng tính tan &amp; Máy tính số Mol.`;
     let chemBtn = 'Vào môn Hóa ❯';
-    if (!isAll && gn <= 5) {
-      chemCardTitle = 'Khoa Học &amp; Nguyên Tố';
-      chemDesc = `Làm quen các chất &amp; nguyên tố gần gũi quanh em (Khí Oxygen, Nước, Sắt, Đồng, Vàng...) có phát âm dành cho Lớp ${gn}.`;
+    if (!isAll && gn <= 3) {
+      chemCardTitle = `Tự Nhiên &amp; Xã Hội ${gn}`;
+      chemDesc = `Cây cối, con vật, cơ thể em, bầu trời &amp; thời tiết – câu hỏi dễ, có giải thích (sách Kết nối tri thức lớp ${gn}).`;
+      chemBtn = 'Khám phá ngay ❯';
+    } else if (!isAll && gn <= 5) {
+      chemCardTitle = `Khoa Học ${gn}`;
+      chemDesc = gn === 4
+        ? `Nước, không khí, âm thanh, ánh sáng &amp; nhiệt – bài tập ngắn có giải thích (sách Khoa học lớp 4).`
+        : `Dung dịch, sự biến đổi của chất, vật liệu &amp; năng lượng – bài tập ngắn có giải thích (sách Khoa học lớp 5).`;
       chemBtn = 'Khám phá ngay ❯';
     } else if (gn === 6) {
-      chemCardTitle = 'KHTN &amp; Nguyên Tố';
-      chemDesc = `Tìm hiểu chất, Oxygen – Không khí, vật liệu quanh ta &amp; làm quen Bảng nguyên tố có phát âm (Lớp 6).`;
+      chemCardTitle = 'KHTN 6';
+      chemDesc = `Ba thể của chất, oxygen – không khí, vật liệu – nhiên liệu, hỗn hợp &amp; tách chất (sách KHTN lớp 6).`;
       chemBtn = 'Vào KHTN 6 ❯';
     } else if (gn === 7) {
-      chemCardTitle = 'Hóa Học (KHTN 7)';
-      chemDesc = `Nguyên tử, ký hiệu &amp; danh pháp IUPAC, hóa trị, khối lượng phân tử &amp; Bảng tuần hoàn 118 nguyên tố (Lớp 7).`;
+      chemCardTitle = 'KHTN 7';
+      chemDesc = `Nguyên tử, ký hiệu &amp; tên 20 nguyên tố đầu, hóa trị, khối lượng phân tử (sách KHTN lớp 7).`;
+      chemBtn = 'Vào KHTN 7 ❯';
     }
-
     box.innerHTML = `
       <div class="home-clean-wrap">
         <div class="home-header-compact">
@@ -24766,7 +25042,7 @@ const ChemApp = {
   syncTabPills() {
     const gn = parseInt(App.studentGrade, 10);
     const isAll = isNaN(gn);
-    const isElemOrG6 = !isAll && gn <= 6;
+    const isJunior = !isAll && gn <= 6;
     const isG7 = gn === 7;
 
     const pPlay = document.querySelector('[data-chem-tab="play"]');
@@ -24774,15 +25050,20 @@ const ChemApp = {
     const pSol = document.querySelector('[data-chem-tab="solub"]');
     const pCalc = document.querySelector('[data-chem-tab="calc"]');
     const pLook = document.querySelector('[data-chem-tab="lookup"]');
+    const bar = document.querySelector('#view-chem .pill-bar');
 
-    if (pPlay) pPlay.textContent = isElemOrG6 ? `🎮 Khám Phá Chất & Nguyên Tố (Lớp ${gn})` : (isG7 ? '🎮 Luyện Tập KHTN 7' : '🎮 Luyện Tập (8 Chế Độ)');
-    if (pPt) pPt.textContent = isElemOrG6 ? '🧱 Bảng Nguyên Tố Có Phát Âm' : '🧱 Bảng Tuần Hoàn 118 NT';
-    if (pSol) pSol.hidden = isElemOrG6 || isG7;
-    if (pCalc) pCalc.hidden = isElemOrG6 || isG7;
-    if (pLook) pLook.hidden = isElemOrG6;
+    if (pPlay) {
+      if (isJunior) pPlay.textContent = gn <= 3 ? `🌟 Tự Nhiên & Xã Hội ${gn}` : (gn <= 5 ? `🌟 Khoa Học ${gn}` : '🌟 KHTN 6');
+      else pPlay.textContent = isG7 ? '🎮 Luyện Tập KHTN 7' : '🎮 Luyện Tập (8 Chế Độ)';
+    }
+    if (pPt) { pPt.textContent = isG7 ? '🧱 Bảng Tuần Hoàn (20 NT đầu)' : '🧱 Bảng Tuần Hoàn 118 NT'; pPt.hidden = isJunior; }
+    if (pSol) pSol.hidden = isJunior || isG7;
+    if (pCalc) pCalc.hidden = isJunior || isG7;
+    if (pLook) pLook.hidden = isJunior || isG7;
+    if (bar) bar.hidden = isJunior;
 
-    if (isElemOrG6 && ['solub', 'calc', 'lookup'].includes(this.tab)) this.tab = 'play';
-    if (isG7 && ['solub', 'calc'].includes(this.tab)) this.tab = 'play';
+    if (isJunior && this.tab !== 'play') this.tab = 'play';
+    if (isG7 && ['solub', 'calc', 'lookup'].includes(this.tab)) this.tab = 'play';
 
     document.querySelectorAll('[data-chem-tab]').forEach((b) => {
       b.classList.toggle('active', b.getAttribute('data-chem-tab') === this.tab);
@@ -24879,31 +25160,7 @@ const ChemApp = {
       }));
     }
 
-    if (mode === 'kids_life') {
-      return CHEM_KIDS_QUIZ.map((item) => ({
-        q: item.q, a: item.a, sub: 'Khám phá chất & nguyên tố gần gũi trong đời sống hằng ngày', hint: item.hint,
-        mode: 'calc_prob', forceMcq: true, opts: shuffleArr([...item.opts])
-      }));
-    }
-
-    if (mode === 'kids_name' || mode === 'kids_sym') {
-      const familiarZ = [1, 2, 6, 7, 8, 11, 13, 17, 20, 26, 29, 30, 47, 79];
-      const kEls = CHEM_DATA.elements.filter((e) => familiarZ.includes(e.z));
-      if (mode === 'kids_name') {
-        const allN = kEls.map((e) => e.name);
-        return kEls.map((e) => ({
-          q: `${e.vi} (${e.sym})`, a: e.name, sub: `Ứng dụng: ${e.use} · ${e.ipa}`, speakTxt: e.name,
-          mode: 'calc_prob', forceMcq: true, hint: `${e.vi} trong tiếng Anh khoa học gọi là ${e.name} (${e.ipa}).`,
-          opts: this.makeTextOpts(e.name, allN)
-        }));
-      }
-      const allS = kEls.map((e) => e.sym);
-      return kEls.map((e) => ({
-        q: `${e.name} (${e.vi})`, a: e.sym, sub: `Ứng dụng: ${e.use}`, speakTxt: e.name,
-        mode: 'symbol', forceMcq: true, hint: `Nguyên tố ${e.name} (${e.vi}) có ký hiệu hóa học là ${e.sym}.`,
-        opts: this.makeTextOpts(e.sym, allS)
-      }));
-    }
+    if (String(mode).startsWith('jr:')) return ChemJunior.buildPool(String(mode).slice(3));
     return [];
   },
 
@@ -25025,33 +25282,7 @@ const ChemApp = {
     if (!this.game) {
       App.enterHandler = null;
       const gn = parseInt(App.studentGrade, 10);
-      if (!isNaN(gn) && gn <= 6) {
-        const kidModes = [
-          ['kids_life', '1. KHÁM PHÁ CÁC CHẤT & NGUYÊN TỐ QUANH EM', 'Tìm hiểu Nước, Khí Oxygen, Sắt, Đồng, Nhôm, Vàng, Calcium trong đời sống'],
-          ['kids_name', '2. LÀM QUEN TÊN TIẾNG ANH 14 NGUYÊN TỐ QUEN THUỘC', 'Trắc nghiệm nhẹ nhàng có giọng đọc chuẩn cho nguyên tố đời sống'],
-          ['kids_sym', '3. NHẬN BIẾT KÝ HIỆU CƠ BẢN (O, H, C, Fe, Cu, Au, Ag...)', 'Trò chơi trắc nghiệm nhớ nhanh ký hiệu các chất gần gũi']
-        ];
-        box.innerHTML = `
-          <div class="compact-toolbar">
-            <b style="color:var(--chem);font-size:0.9rem">🌟 Khám Phá Tự Nhiên &amp; Nguyên Tố Quanh Em (Dành riêng cho Lớp ${gn})</b>
-            <span class="ftag">Trắc nghiệm trực quan · Có phát âm · Không chứa công thức Hóa cấp trên</span>
-          </div>
-          <div class="chem-glass-card">
-            <div class="chem-modes-grid" style="grid-template-columns:1fr">
-              ${kidModes.map(([m, title, desc]) => `
-                <button class="chem-mode-btn" onclick="ChemApp.startGame('${m}')">
-                  <span>
-                    <div style="font-weight:900;font-size:0.94rem">${title}</div>
-                    <div style="font-weight:500;font-size:0.82rem;color:var(--mu);margin-top:2px">${desc}</div>
-                  </span>
-                  <span style="font-size:1.1rem;color:var(--chem);flex-shrink:0">❯</span>
-                </button>
-              `).join('')}
-            </div>
-          </div>
-        `;
-        return;
-      }
+      if (!isNaN(gn) && gn <= 6) { ChemJunior.renderMenu(box, gn); return; }
 
       const allModes = [
         ['valency', '1. ÔN TẬP HÓA TRỊ (I, II, III...)', 'Nhớ nhanh hóa trị nguyên tố & gốc acid'],
@@ -25063,7 +25294,7 @@ const ChemApp = {
         ['equation', '7. CÂN BẰNG PHƯƠNG TRÌNH HÓA HỌC', 'Điền bộ hệ số tối giản cho 20 phản ứng trọng tâm'],
         ['calc_prob', '8. GIẢI TOÁN MOL · NỒNG ĐỘ · NHẬN BIẾT', 'Bài tập điều kiện chuẩn 24,79 L/mol, CM, C%, hiệu suất']
       ];
-      const modes = gn === 7 ? allModes.slice(0, 6) : allModes;
+      const modes = gn === 7 ? [allModes[0], allModes[1], allModes[2], allModes[5]] : allModes;
 
       box.innerHTML = `
         <div class="compact-toolbar">
@@ -25296,6 +25527,7 @@ const ChemApp = {
     }
     const kw = this.ptSearch.trim().toLowerCase();
     const isMatch = (e) => {
+      if (parseInt(App.studentGrade, 10) === 7 && e.z > 20) return false;
       if (this.ptCatFilter !== 'all' && e.cat !== this.ptCatFilter) return false;
       if (!kw) return true;
       return String(e.z) === kw || [e.sym, e.name, e.vi].some((s) => s.toLowerCase().includes(kw));
